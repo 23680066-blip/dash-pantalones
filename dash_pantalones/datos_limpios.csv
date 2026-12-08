@@ -1,0 +1,481 @@
+ID_Venta,Fecha,Dia_Semana,Tipo_Dia,ID_Producto,Cantidad,ID_Cliente_Seudonimo,ID_Vendedor_Seudonimo,ID_Detalle_Venta,Nombre_Producto,Categoria,Genero,Corte,Marca,Talla,Costo_Compra_Simulado,Precio_Habitual,Precio_Escenario_Promocion,ing1,ing2,costo,util1,util2
+V-0001,2026-09-01,Martes,Entre semana,ACC-004,1,CLI-D9436FBF,VND-03,DET-0001,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,20,20,8,12,12
+V-0002,2026-09-01,Martes,Entre semana,PAN-D-015,1,CLI-52215798,VND-02,DET-0002,Pantalón Dama Entubado Zara T-9,Pantalón,Dama,Entubado,Zara,9,210,400,380,400,380,210,190,170
+V-0003,2026-09-01,Martes,Entre semana,PAN-D-043,1,CLI-2A2708AD,VND-03,DET-0003,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0004,2026-09-01,Martes,Entre semana,PAN-D-014,1,CLI-52215798,VND-01,DET-0004,Pantalón Dama Entubado Zara T-7,Pantalón,Dama,Entubado,Zara,7,210,400,380,400,380,210,190,170
+V-0005,2026-09-01,Martes,Entre semana,PAN-D-005,1,CLI-C4D9EC92,VND-02,DET-0005,Pantalón Dama Entubado Levi's T-13,Pantalón,Dama,Entubado,Levi's,13,240,400,380,400,380,240,160,140
+V-0006,2026-09-02,Miércoles,Entre semana,PAN-D-032,1,CLI-52215798,VND-03,DET-0006,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0007,2026-09-02,Miércoles,Entre semana,ACC-006,1,CLI-F5385F16,VND-02,DET-0007,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,65,65,28,37,37
+V-0008,2026-09-02,Miércoles,Entre semana,PAN-D-053,1,CLI-52215798,VND-01,DET-0008,Pantalón Dama Baggy Zara T-13,Pantalón,Dama,Baggy,Zara,13,210,400,400,400,400,210,190,190
+V-0009,2026-09-02,Miércoles,Entre semana,PAN-D-009,1,CLI-52215798,VND-01,DET-0009,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,9,190,400,380,400,380,190,210,190
+V-0009,2026-09-02,Miércoles,Entre semana,PAN-C-004,1,CLI-52215798,VND-01,DET-0010,Pantalón Caballero Recto Marca_Simulada_A T-34,Pantalón,Caballero,Recto,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0010,2026-09-03,Jueves,Entre semana,PAN-D-011,2,CLI-BEB53228,VND-01,DET-0011,Pantalón Dama Entubado Oggi T-13,Pantalón,Dama,Entubado,Oggi,13,190,400,380,800,760,380,420,380
+V-0011,2026-09-03,Jueves,Entre semana,PAN-C-013,1,CLI-52215798,VND-03,DET-0012,Pantalón Caballero Slim Marca_Simulada_A T-28,Pantalón,Caballero,Slim,Marca_Simulada_A,28,220,400,400,400,400,220,180,180
+V-0012,2026-09-03,Jueves,Entre semana,PAN-C-002,1,CLI-52215798,VND-01,DET-0013,Pantalón Caballero Recto Marca_Simulada_A T-30,Pantalón,Caballero,Recto,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0013,2026-09-04,Viernes,Fin de semana,PAN-D-023,2,CLI-52215798,VND-02,DET-0014,Pantalón Dama Entubado Guess T-13,Pantalón,Dama,Entubado,Guess,13,250,400,380,800,760,500,300,260
+V-0013,2026-09-04,Viernes,Fin de semana,PAN-C-001,2,CLI-52215798,VND-02,DET-0015,Pantalón Caballero Recto Marca_Simulada_A T-28,Pantalón,Caballero,Recto,Marca_Simulada_A,28,220,400,400,800,800,440,360,360
+V-0014,2026-09-04,Viernes,Fin de semana,ACC-004,2,CLI-52215798,VND-03,DET-0016,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,40,40,16,24,24
+V-0015,2026-09-04,Viernes,Fin de semana,PAN-D-052,1,CLI-52215798,VND-02,DET-0017,Pantalón Dama Baggy Zara T-11,Pantalón,Dama,Baggy,Zara,11,210,400,400,400,400,210,190,190
+V-0015,2026-09-04,Viernes,Fin de semana,PAN-D-022,1,CLI-52215798,VND-02,DET-0018,Pantalón Dama Entubado Guess T-11,Pantalón,Dama,Entubado,Guess,11,250,400,380,400,380,250,150,130
+V-0016,2026-09-04,Viernes,Fin de semana,PAN-D-049,1,CLI-4FCD1B5B,VND-01,DET-0019,Pantalón Dama Baggy Zara T-5,Pantalón,Dama,Baggy,Zara,5,210,400,400,400,400,210,190,190
+V-0017,2026-09-04,Viernes,Fin de semana,PAN-C-020,1,CLI-52215798,VND-02,DET-0020,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0018,2026-09-04,Viernes,Fin de semana,PAN-C-003,1,CLI-52215798,VND-01,DET-0021,Pantalón Caballero Recto Marca_Simulada_A T-32,Pantalón,Caballero,Recto,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0019,2026-09-04,Viernes,Fin de semana,PAN-C-021,1,CLI-A04AFD09,VND-03,DET-0022,Pantalón Caballero Slim Marca_Simulada_B T-32,Pantalón,Caballero,Slim,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0020,2026-09-04,Viernes,Fin de semana,PAN-C-010,1,CLI-52215798,VND-03,DET-0023,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0020,2026-09-04,Viernes,Fin de semana,ACC-003,1,CLI-52215798,VND-03,DET-0024,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,30,30,12,18,18
+V-0021,2026-09-04,Viernes,Fin de semana,PAN-D-018,1,CLI-52215798,VND-02,DET-0025,Pantalón Dama Entubado Zara T-15,Pantalón,Dama,Entubado,Zara,15,210,400,380,400,380,210,190,170
+V-0022,2026-09-04,Viernes,Fin de semana,ACC-004,3,CLI-52215798,VND-01,DET-0026,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,60,60,24,36,36
+V-0023,2026-09-04,Viernes,Fin de semana,PAN-C-003,1,CLI-52215798,VND-01,DET-0027,Pantalón Caballero Recto Marca_Simulada_A T-32,Pantalón,Caballero,Recto,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0023,2026-09-04,Viernes,Fin de semana,PAN-D-045,1,CLI-52215798,VND-01,DET-0028,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,9,210,400,400,400,400,210,190,190
+V-0024,2026-09-05,Sábado,Fin de semana,ACC-005,3,CLI-52215798,VND-03,DET-0029,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,75,75,30,45,45
+V-0025,2026-09-05,Sábado,Fin de semana,PAN-D-045,1,CLI-52215798,VND-01,DET-0030,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,9,210,400,400,400,400,210,190,190
+V-0026,2026-09-05,Sábado,Fin de semana,ACC-003,2,CLI-52215798,VND-01,DET-0031,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,60,60,24,36,36
+V-0027,2026-09-05,Sábado,Fin de semana,PAN-D-015,2,CLI-6E4FCF26,VND-02,DET-0032,Pantalón Dama Entubado Zara T-9,Pantalón,Dama,Entubado,Zara,9,210,400,380,800,760,420,380,340
+V-0028,2026-09-05,Sábado,Fin de semana,PAN-D-005,1,CLI-BE0ADD46,VND-02,DET-0033,Pantalón Dama Entubado Levi's T-13,Pantalón,Dama,Entubado,Levi's,13,240,400,380,400,380,240,160,140
+V-0029,2026-09-05,Sábado,Fin de semana,PAN-C-016,1,CLI-52215798,VND-01,DET-0034,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0030,2026-09-05,Sábado,Fin de semana,PAN-D-040,1,CLI-52215798,VND-03,DET-0035,Pantalón Dama Recto Levi's T-11,Pantalón,Dama,Recto,Levi's,11,240,400,400,400,400,240,160,160
+V-0031,2026-09-05,Sábado,Fin de semana,PAN-D-003,1,CLI-09F915CF,VND-01,DET-0036,Pantalón Dama Entubado Levi's T-9,Pantalón,Dama,Entubado,Levi's,9,240,400,380,400,380,240,160,140
+V-0032,2026-09-06,Domingo,Fin de semana,ACC-001,1,CLI-52215798,VND-01,DET-0037,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,35,35,15,20,20
+V-0033,2026-09-06,Domingo,Fin de semana,ACC-005,1,CLI-52215798,VND-01,DET-0038,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,25,25,10,15,15
+V-0034,2026-09-06,Domingo,Fin de semana,PAN-D-043,1,CLI-09F915CF,VND-02,DET-0039,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0035,2026-09-06,Domingo,Fin de semana,PAN-D-034,1,CLI-52215798,VND-03,DET-0040,Pantalón Dama Recto Oggi T-11,Pantalón,Dama,Recto,Oggi,11,190,400,400,400,400,190,210,210
+V-0036,2026-09-06,Domingo,Fin de semana,PAN-D-015,2,CLI-52215798,VND-01,DET-0041,Pantalón Dama Entubado Zara T-9,Pantalón,Dama,Entubado,Zara,9,210,400,380,800,760,420,380,340
+V-0037,2026-09-06,Domingo,Fin de semana,PAN-D-009,2,CLI-52215798,VND-03,DET-0042,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,9,190,400,380,800,760,380,420,380
+V-0037,2026-09-06,Domingo,Fin de semana,PAN-C-010,1,CLI-52215798,VND-03,DET-0043,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0038,2026-09-06,Domingo,Fin de semana,PAN-C-020,1,CLI-52215798,VND-01,DET-0044,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0039,2026-09-06,Domingo,Fin de semana,PAN-D-021,1,CLI-E7997ED3,VND-01,DET-0045,Pantalón Dama Entubado Guess T-9,Pantalón,Dama,Entubado,Guess,9,250,400,380,400,380,250,150,130
+V-0040,2026-09-07,Lunes,Entre semana,PAN-D-001,1,CLI-7F24CA58,VND-01,DET-0046,Pantalón Dama Entubado Levi's T-5,Pantalón,Dama,Entubado,Levi's,5,240,400,380,400,380,240,160,140
+V-0040,2026-09-07,Lunes,Entre semana,PAN-D-012,1,CLI-7F24CA58,VND-01,DET-0047,Pantalón Dama Entubado Oggi T-15,Pantalón,Dama,Entubado,Oggi,15,190,400,380,400,380,190,210,190
+V-0041,2026-09-07,Lunes,Entre semana,ACC-004,1,CLI-52215798,VND-03,DET-0048,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,20,20,8,12,12
+V-0042,2026-09-07,Lunes,Entre semana,PAN-D-016,1,CLI-52215798,VND-01,DET-0049,Pantalón Dama Entubado Zara T-11,Pantalón,Dama,Entubado,Zara,11,210,400,380,400,380,210,190,170
+V-0043,2026-09-07,Lunes,Entre semana,PAN-D-053,1,CLI-52215798,VND-03,DET-0050,Pantalón Dama Baggy Zara T-13,Pantalón,Dama,Baggy,Zara,13,210,400,400,400,400,210,190,190
+V-0044,2026-09-07,Lunes,Entre semana,PAN-D-030,1,CLI-21856788,VND-03,DET-0051,Pantalón Dama Acampanado Levi's T-15,Pantalón,Dama,Acampanado,Levi's,15,240,400,400,400,400,240,160,160
+V-0045,2026-09-07,Lunes,Entre semana,PAN-D-017,1,CLI-BB0BEAD9,VND-01,DET-0052,Pantalón Dama Entubado Zara T-13,Pantalón,Dama,Entubado,Zara,13,210,400,380,400,380,210,190,170
+V-0046,2026-09-08,Martes,Entre semana,PAN-D-029,1,CLI-52215798,VND-01,DET-0053,Pantalón Dama Acampanado Levi's T-13,Pantalón,Dama,Acampanado,Levi's,13,240,400,400,400,400,240,160,160
+V-0047,2026-09-08,Martes,Entre semana,ACC-003,2,CLI-D1902072,VND-01,DET-0054,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,60,60,24,36,36
+V-0047,2026-09-08,Martes,Entre semana,PAN-C-016,1,CLI-D1902072,VND-01,DET-0055,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0048,2026-09-08,Martes,Entre semana,PAN-C-018,1,CLI-52215798,VND-02,DET-0056,Pantalón Caballero Slim Marca_Simulada_A T-38,Pantalón,Caballero,Slim,Marca_Simulada_A,38,220,400,400,400,400,220,180,180
+V-0049,2026-09-08,Martes,Entre semana,PAN-C-014,1,CLI-52215798,VND-01,DET-0057,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0050,2026-09-09,Miércoles,Entre semana,ACC-006,1,CLI-82F9E2EC,VND-03,DET-0058,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,65,65,28,37,37
+V-0050,2026-09-09,Miércoles,Entre semana,PAN-D-002,1,CLI-82F9E2EC,VND-03,DET-0059,Pantalón Dama Entubado Levi's T-7,Pantalón,Dama,Entubado,Levi's,7,240,400,380,400,380,240,160,140
+V-0051,2026-09-09,Miércoles,Entre semana,PAN-C-008,1,CLI-52215798,VND-02,DET-0060,Pantalón Caballero Recto Marca_Simulada_B T-30,Pantalón,Caballero,Recto,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0052,2026-09-09,Miércoles,Entre semana,ACC-005,1,CLI-82F9E2EC,VND-01,DET-0061,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,25,25,10,15,15
+V-0053,2026-09-10,Jueves,Entre semana,PAN-D-032,1,CLI-52215798,VND-03,DET-0062,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0054,2026-09-10,Jueves,Entre semana,PAN-D-028,1,CLI-52215798,VND-01,DET-0063,Pantalón Dama Acampanado Levi's T-11,Pantalón,Dama,Acampanado,Levi's,11,240,400,400,400,400,240,160,160
+V-0055,2026-09-10,Jueves,Entre semana,PAN-D-035,1,CLI-52215798,VND-01,DET-0064,Pantalón Dama Recto Oggi T-13,Pantalón,Dama,Recto,Oggi,13,190,400,400,400,400,190,210,210
+V-0056,2026-09-11,Viernes,Fin de semana,PAN-D-045,2,CLI-52215798,VND-02,DET-0065,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,9,210,400,400,800,800,420,380,380
+V-0057,2026-09-11,Viernes,Fin de semana,PAN-C-005,1,CLI-4FCD1B5B,VND-02,DET-0066,Pantalón Caballero Recto Marca_Simulada_A T-36,Pantalón,Caballero,Recto,Marca_Simulada_A,36,220,400,400,400,400,220,180,180
+V-0058,2026-09-11,Viernes,Fin de semana,PAN-C-010,1,CLI-A04AFD09,VND-03,DET-0067,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0059,2026-09-11,Viernes,Fin de semana,PAN-D-024,1,CLI-52215798,VND-01,DET-0068,Pantalón Dama Entubado Guess T-15,Pantalón,Dama,Entubado,Guess,15,250,400,380,400,380,250,150,130
+V-0060,2026-09-11,Viernes,Fin de semana,PAN-C-002,2,CLI-6E4FCF26,VND-02,DET-0069,Pantalón Caballero Recto Marca_Simulada_A T-30,Pantalón,Caballero,Recto,Marca_Simulada_A,30,220,400,400,800,800,440,360,360
+V-0061,2026-09-11,Viernes,Fin de semana,PAN-D-033,1,CLI-BB0BEAD9,VND-01,DET-0070,Pantalón Dama Recto Oggi T-9,Pantalón,Dama,Recto,Oggi,9,190,400,400,400,400,190,210,210
+V-0061,2026-09-11,Viernes,Fin de semana,PAN-D-008,1,CLI-BB0BEAD9,VND-01,DET-0071,Pantalón Dama Entubado Oggi T-7,Pantalón,Dama,Entubado,Oggi,7,190,400,380,400,380,190,210,190
+V-0062,2026-09-11,Viernes,Fin de semana,PAN-C-005,1,CLI-1D85E562,VND-03,DET-0072,Pantalón Caballero Recto Marca_Simulada_A T-36,Pantalón,Caballero,Recto,Marca_Simulada_A,36,220,400,400,400,400,220,180,180
+V-0063,2026-09-11,Viernes,Fin de semana,PAN-D-051,1,CLI-52215798,VND-03,DET-0073,Pantalón Dama Baggy Zara T-9,Pantalón,Dama,Baggy,Zara,9,210,400,400,400,400,210,190,190
+V-0063,2026-09-11,Viernes,Fin de semana,PAN-D-015,2,CLI-52215798,VND-03,DET-0074,Pantalón Dama Entubado Zara T-9,Pantalón,Dama,Entubado,Zara,9,210,400,380,800,760,420,380,340
+V-0064,2026-09-11,Viernes,Fin de semana,PAN-D-018,1,CLI-52215798,VND-03,DET-0075,Pantalón Dama Entubado Zara T-15,Pantalón,Dama,Entubado,Zara,15,210,400,380,400,380,210,190,170
+V-0065,2026-09-11,Viernes,Fin de semana,PAN-C-013,1,CLI-18242C67,VND-02,DET-0076,Pantalón Caballero Slim Marca_Simulada_A T-28,Pantalón,Caballero,Slim,Marca_Simulada_A,28,220,400,400,400,400,220,180,180
+V-0066,2026-09-12,Sábado,Fin de semana,ACC-002,1,CLI-52215798,VND-02,DET-0077,Diadema,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,20,50,50,50,50,20,30,30
+V-0067,2026-09-12,Sábado,Fin de semana,ACC-003,4,CLI-52215798,VND-03,DET-0078,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,120,120,48,72,72
+V-0068,2026-09-12,Sábado,Fin de semana,ACC-001,2,CLI-05417498,VND-03,DET-0079,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,70,70,30,40,40
+V-0069,2026-09-12,Sábado,Fin de semana,PAN-D-044,1,CLI-52215798,VND-02,DET-0080,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0070,2026-09-12,Sábado,Fin de semana,PAN-D-043,1,CLI-BE0ADD46,VND-01,DET-0081,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0071,2026-09-12,Sábado,Fin de semana,ACC-002,1,CLI-52215798,VND-02,DET-0082,Diadema,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,20,50,50,50,50,20,30,30
+V-0072,2026-09-12,Sábado,Fin de semana,PAN-C-008,1,CLI-52215798,VND-02,DET-0083,Pantalón Caballero Recto Marca_Simulada_B T-30,Pantalón,Caballero,Recto,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0073,2026-09-12,Sábado,Fin de semana,PAN-D-027,1,CLI-52215798,VND-03,DET-0084,Pantalón Dama Acampanado Levi's T-9,Pantalón,Dama,Acampanado,Levi's,9,240,400,400,400,400,240,160,160
+V-0073,2026-09-12,Sábado,Fin de semana,ACC-001,4,CLI-52215798,VND-03,DET-0085,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,140,140,60,80,80
+V-0074,2026-09-12,Sábado,Fin de semana,ACC-006,4,CLI-2A2708AD,VND-03,DET-0086,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,260,260,112,148,148
+V-0074,2026-09-12,Sábado,Fin de semana,PAN-D-004,1,CLI-2A2708AD,VND-03,DET-0087,Pantalón Dama Entubado Levi's T-11,Pantalón,Dama,Entubado,Levi's,11,240,400,380,400,380,240,160,140
+V-0075,2026-09-12,Sábado,Fin de semana,PAN-D-029,2,CLI-C4D9EC92,VND-03,DET-0088,Pantalón Dama Acampanado Levi's T-13,Pantalón,Dama,Acampanado,Levi's,13,240,400,400,800,800,480,320,320
+V-0076,2026-09-13,Domingo,Fin de semana,ACC-003,1,CLI-7F24CA58,VND-01,DET-0089,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,30,30,12,18,18
+V-0077,2026-09-13,Domingo,Fin de semana,PAN-D-003,1,CLI-11F5F233,VND-03,DET-0090,Pantalón Dama Entubado Levi's T-9,Pantalón,Dama,Entubado,Levi's,9,240,400,380,400,380,240,160,140
+V-0078,2026-09-13,Domingo,Fin de semana,ACC-002,2,CLI-4FA49B50,VND-01,DET-0091,Diadema,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,20,50,50,100,100,40,60,60
+V-0079,2026-09-13,Domingo,Fin de semana,ACC-003,1,CLI-52215798,VND-01,DET-0092,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,30,30,12,18,18
+V-0080,2026-09-13,Domingo,Fin de semana,PAN-C-016,1,CLI-52215798,VND-01,DET-0093,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0081,2026-09-13,Domingo,Fin de semana,ACC-006,1,CLI-52215798,VND-03,DET-0094,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,65,65,28,37,37
+V-0082,2026-09-13,Domingo,Fin de semana,PAN-C-001,1,CLI-05417498,VND-03,DET-0095,Pantalón Caballero Recto Marca_Simulada_A T-28,Pantalón,Caballero,Recto,Marca_Simulada_A,28,220,400,400,400,400,220,180,180
+V-0082,2026-09-13,Domingo,Fin de semana,PAN-D-018,1,CLI-05417498,VND-03,DET-0096,Pantalón Dama Entubado Zara T-15,Pantalón,Dama,Entubado,Zara,15,210,400,380,400,380,210,190,170
+V-0083,2026-09-13,Domingo,Fin de semana,PAN-C-008,1,CLI-52215798,VND-03,DET-0097,Pantalón Caballero Recto Marca_Simulada_B T-30,Pantalón,Caballero,Recto,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0084,2026-09-13,Domingo,Fin de semana,PAN-D-009,1,CLI-4FCD1B5B,VND-01,DET-0098,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,9,190,400,380,400,380,190,210,190
+V-0085,2026-09-13,Domingo,Fin de semana,PAN-D-009,1,CLI-52215798,VND-03,DET-0099,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,9,190,400,380,400,380,190,210,190
+V-0086,2026-09-14,Lunes,Entre semana,PAN-C-010,1,CLI-52215798,VND-02,DET-0100,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0087,2026-09-14,Lunes,Entre semana,PAN-C-024,1,CLI-52215798,VND-03,DET-0101,Pantalón Caballero Slim Marca_Simulada_B T-38,Pantalón,Caballero,Slim,Marca_Simulada_B,38,235,400,400,400,400,235,165,165
+V-0088,2026-09-14,Lunes,Entre semana,PAN-D-033,1,CLI-52215798,VND-01,DET-0102,Pantalón Dama Recto Oggi T-9,Pantalón,Dama,Recto,Oggi,9,190,400,400,400,400,190,210,210
+V-0089,2026-09-15,Martes,Entre semana,PAN-D-011,1,CLI-52215798,VND-01,DET-0103,Pantalón Dama Entubado Oggi T-13,Pantalón,Dama,Entubado,Oggi,13,190,400,380,400,380,190,210,190
+V-0090,2026-09-15,Martes,Entre semana,PAN-D-004,1,CLI-52215798,VND-02,DET-0104,Pantalón Dama Entubado Levi's T-11,Pantalón,Dama,Entubado,Levi's,11,240,400,380,400,380,240,160,140
+V-0091,2026-09-15,Martes,Entre semana,PAN-C-007,1,CLI-18242C67,VND-01,DET-0105,Pantalón Caballero Recto Marca_Simulada_B T-28,Pantalón,Caballero,Recto,Marca_Simulada_B,28,235,400,400,400,400,235,165,165
+V-0092,2026-09-15,Martes,Entre semana,PAN-D-049,1,CLI-2A2708AD,VND-03,DET-0106,Pantalón Dama Baggy Zara T-5,Pantalón,Dama,Baggy,Zara,5,210,400,400,400,400,210,190,190
+V-0093,2026-09-15,Martes,Entre semana,PAN-D-048,1,CLI-52215798,VND-03,DET-0107,Pantalón Dama Mom jean Zara T-15,Pantalón,Dama,Mom jean,Zara,15,210,400,400,400,400,210,190,190
+V-0094,2026-09-16,Miércoles,Entre semana,PAN-D-051,1,CLI-52215798,VND-02,DET-0108,Pantalón Dama Baggy Zara T-9,Pantalón,Dama,Baggy,Zara,9,210,400,400,400,400,210,190,190
+V-0095,2026-09-16,Miércoles,Entre semana,ACC-003,2,CLI-2A2708AD,VND-02,DET-0109,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,60,60,24,36,36
+V-0095,2026-09-16,Miércoles,Entre semana,PAN-D-032,1,CLI-2A2708AD,VND-02,DET-0110,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0096,2026-09-16,Miércoles,Entre semana,PAN-D-030,1,CLI-4FCD1B5B,VND-01,DET-0111,Pantalón Dama Acampanado Levi's T-15,Pantalón,Dama,Acampanado,Levi's,15,240,400,400,400,400,240,160,160
+V-0097,2026-09-16,Miércoles,Entre semana,PAN-D-005,1,CLI-52215798,VND-03,DET-0112,Pantalón Dama Entubado Levi's T-13,Pantalón,Dama,Entubado,Levi's,13,240,400,380,400,380,240,160,140
+V-0097,2026-09-16,Miércoles,Entre semana,PAN-C-007,1,CLI-52215798,VND-03,DET-0113,Pantalón Caballero Recto Marca_Simulada_B T-28,Pantalón,Caballero,Recto,Marca_Simulada_B,28,235,400,400,400,400,235,165,165
+V-0098,2026-09-16,Miércoles,Entre semana,PAN-D-030,1,CLI-82F9E2EC,VND-01,DET-0114,Pantalón Dama Acampanado Levi's T-15,Pantalón,Dama,Acampanado,Levi's,15,240,400,400,400,400,240,160,160
+V-0098,2026-09-16,Miércoles,Entre semana,ACC-006,2,CLI-82F9E2EC,VND-01,DET-0115,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,130,130,56,74,74
+V-0099,2026-09-17,Jueves,Entre semana,PAN-D-052,1,CLI-52215798,VND-02,DET-0116,Pantalón Dama Baggy Zara T-11,Pantalón,Dama,Baggy,Zara,11,210,400,400,400,400,210,190,190
+V-0099,2026-09-17,Jueves,Entre semana,PAN-D-051,1,CLI-52215798,VND-02,DET-0117,Pantalón Dama Baggy Zara T-9,Pantalón,Dama,Baggy,Zara,9,210,400,400,400,400,210,190,190
+V-0100,2026-09-17,Jueves,Entre semana,PAN-C-016,1,CLI-52215798,VND-03,DET-0118,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0101,2026-09-17,Jueves,Entre semana,PAN-C-003,2,CLI-11F5F233,VND-02,DET-0119,Pantalón Caballero Recto Marca_Simulada_A T-32,Pantalón,Caballero,Recto,Marca_Simulada_A,32,220,400,400,800,800,440,360,360
+V-0102,2026-09-18,Viernes,Fin de semana,PAN-C-001,1,CLI-82F9E2EC,VND-01,DET-0120,Pantalón Caballero Recto Marca_Simulada_A T-28,Pantalón,Caballero,Recto,Marca_Simulada_A,28,220,400,400,400,400,220,180,180
+V-0103,2026-09-18,Viernes,Fin de semana,PAN-C-002,2,CLI-52215798,VND-03,DET-0121,Pantalón Caballero Recto Marca_Simulada_A T-30,Pantalón,Caballero,Recto,Marca_Simulada_A,30,220,400,400,800,800,440,360,360
+V-0103,2026-09-18,Viernes,Fin de semana,PAN-D-034,1,CLI-52215798,VND-03,DET-0122,Pantalón Dama Recto Oggi T-11,Pantalón,Dama,Recto,Oggi,11,190,400,400,400,400,190,210,210
+V-0104,2026-09-18,Viernes,Fin de semana,ACC-006,2,CLI-4FA49B50,VND-03,DET-0123,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,130,130,56,74,74
+V-0105,2026-09-18,Viernes,Fin de semana,PAN-D-002,1,CLI-C4EC9F76,VND-03,DET-0124,Pantalón Dama Entubado Levi's T-7,Pantalón,Dama,Entubado,Levi's,7,240,400,380,400,380,240,160,140
+V-0106,2026-09-18,Viernes,Fin de semana,PAN-D-032,1,CLI-52215798,VND-02,DET-0125,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0107,2026-09-18,Viernes,Fin de semana,PAN-D-032,2,CLI-EF924AAA,VND-01,DET-0126,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,800,800,380,420,420
+V-0108,2026-09-18,Viernes,Fin de semana,ACC-003,1,CLI-52215798,VND-03,DET-0127,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,30,30,12,18,18
+V-0109,2026-09-18,Viernes,Fin de semana,PAN-D-030,1,CLI-52215798,VND-01,DET-0128,Pantalón Dama Acampanado Levi's T-15,Pantalón,Dama,Acampanado,Levi's,15,240,400,400,400,400,240,160,160
+V-0110,2026-09-19,Sábado,Fin de semana,PAN-D-049,1,CLI-52215798,VND-01,DET-0129,Pantalón Dama Baggy Zara T-5,Pantalón,Dama,Baggy,Zara,5,210,400,400,400,400,210,190,190
+V-0111,2026-09-19,Sábado,Fin de semana,PAN-C-010,1,CLI-52215798,VND-02,DET-0130,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0111,2026-09-19,Sábado,Fin de semana,PAN-D-009,1,CLI-52215798,VND-02,DET-0131,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,9,190,400,380,400,380,190,210,190
+V-0112,2026-09-19,Sábado,Fin de semana,PAN-D-045,1,CLI-F5385F16,VND-03,DET-0132,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,9,210,400,400,400,400,210,190,190
+V-0113,2026-09-19,Sábado,Fin de semana,PAN-D-007,1,CLI-6E4FCF26,VND-01,DET-0133,Pantalón Dama Entubado Oggi T-5,Pantalón,Dama,Entubado,Oggi,5,190,400,380,400,380,190,210,190
+V-0114,2026-09-19,Sábado,Fin de semana,PAN-C-015,1,CLI-D9436FBF,VND-03,DET-0134,Pantalón Caballero Slim Marca_Simulada_A T-32,Pantalón,Caballero,Slim,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0115,2026-09-19,Sábado,Fin de semana,PAN-C-003,1,CLI-BEB53228,VND-01,DET-0135,Pantalón Caballero Recto Marca_Simulada_A T-32,Pantalón,Caballero,Recto,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0115,2026-09-19,Sábado,Fin de semana,ACC-006,1,CLI-BEB53228,VND-01,DET-0136,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,65,65,28,37,37
+V-0116,2026-09-19,Sábado,Fin de semana,PAN-D-032,1,CLI-D9436FBF,VND-02,DET-0137,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0116,2026-09-19,Sábado,Fin de semana,PAN-D-010,1,CLI-D9436FBF,VND-02,DET-0138,Pantalón Dama Entubado Oggi T-11,Pantalón,Dama,Entubado,Oggi,11,190,400,380,400,380,190,210,190
+V-0117,2026-09-19,Sábado,Fin de semana,PAN-D-017,1,CLI-21856788,VND-01,DET-0139,Pantalón Dama Entubado Zara T-13,Pantalón,Dama,Entubado,Zara,13,210,400,380,400,380,210,190,170
+V-0118,2026-09-19,Sábado,Fin de semana,ACC-002,3,CLI-D9436FBF,VND-03,DET-0140,Diadema,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,20,50,50,150,150,60,90,90
+V-0119,2026-09-19,Sábado,Fin de semana,PAN-D-043,1,CLI-A60BB547,VND-01,DET-0141,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0120,2026-09-19,Sábado,Fin de semana,PAN-C-023,1,CLI-1D85E562,VND-02,DET-0142,Pantalón Caballero Slim Marca_Simulada_B T-36,Pantalón,Caballero,Slim,Marca_Simulada_B,36,235,400,400,400,400,235,165,165
+V-0121,2026-09-20,Domingo,Fin de semana,PAN-C-015,1,CLI-F5D391CB,VND-03,DET-0143,Pantalón Caballero Slim Marca_Simulada_A T-32,Pantalón,Caballero,Slim,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0122,2026-09-20,Domingo,Fin de semana,PAN-C-013,1,CLI-52215798,VND-01,DET-0144,Pantalón Caballero Slim Marca_Simulada_A T-28,Pantalón,Caballero,Slim,Marca_Simulada_A,28,220,400,400,400,400,220,180,180
+V-0123,2026-09-20,Domingo,Fin de semana,PAN-C-005,1,CLI-A04AFD09,VND-01,DET-0145,Pantalón Caballero Recto Marca_Simulada_A T-36,Pantalón,Caballero,Recto,Marca_Simulada_A,36,220,400,400,400,400,220,180,180
+V-0123,2026-09-20,Domingo,Fin de semana,PAN-D-003,2,CLI-A04AFD09,VND-01,DET-0146,Pantalón Dama Entubado Levi's T-9,Pantalón,Dama,Entubado,Levi's,9,240,400,380,800,760,480,320,280
+V-0124,2026-09-20,Domingo,Fin de semana,PAN-D-025,2,CLI-18242C67,VND-02,DET-0147,Pantalón Dama Acampanado Levi's T-5,Pantalón,Dama,Acampanado,Levi's,5,240,400,400,800,800,480,320,320
+V-0125,2026-09-20,Domingo,Fin de semana,ACC-005,4,CLI-C4EC9F76,VND-02,DET-0148,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,100,100,40,60,60
+V-0126,2026-09-20,Domingo,Fin de semana,ACC-006,2,CLI-52215798,VND-01,DET-0149,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,130,130,56,74,74
+V-0127,2026-09-20,Domingo,Fin de semana,ACC-001,1,CLI-82F9E2EC,VND-01,DET-0150,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,35,35,15,20,20
+V-0127,2026-09-20,Domingo,Fin de semana,PAN-D-021,1,CLI-82F9E2EC,VND-01,DET-0151,Pantalón Dama Entubado Guess T-9,Pantalón,Dama,Entubado,Guess,9,250,400,380,400,380,250,150,130
+V-0128,2026-09-20,Domingo,Fin de semana,PAN-D-032,1,CLI-52215798,VND-03,DET-0152,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0129,2026-09-20,Domingo,Fin de semana,PAN-C-010,1,CLI-82F9E2EC,VND-01,DET-0153,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0129,2026-09-20,Domingo,Fin de semana,PAN-D-003,1,CLI-82F9E2EC,VND-01,DET-0154,Pantalón Dama Entubado Levi's T-9,Pantalón,Dama,Entubado,Levi's,9,240,400,380,400,380,240,160,140
+V-0130,2026-09-20,Domingo,Fin de semana,PAN-D-022,1,CLI-52215798,VND-02,DET-0155,Pantalón Dama Entubado Guess T-11,Pantalón,Dama,Entubado,Guess,11,250,400,380,400,380,250,150,130
+V-0131,2026-09-20,Domingo,Fin de semana,PAN-D-010,1,CLI-52215798,VND-01,DET-0156,Pantalón Dama Entubado Oggi T-11,Pantalón,Dama,Entubado,Oggi,11,190,400,380,400,380,190,210,190
+V-0132,2026-09-21,Lunes,Entre semana,PAN-D-046,2,CLI-52215798,VND-03,DET-0157,Pantalón Dama Mom jean Zara T-11,Pantalón,Dama,Mom jean,Zara,11,210,400,400,800,800,420,380,380
+V-0133,2026-09-21,Lunes,Entre semana,PAN-C-017,1,CLI-52215798,VND-01,DET-0158,Pantalón Caballero Slim Marca_Simulada_A T-36,Pantalón,Caballero,Slim,Marca_Simulada_A,36,220,400,400,400,400,220,180,180
+V-0134,2026-09-21,Lunes,Entre semana,PAN-D-021,2,CLI-52215798,VND-03,DET-0159,Pantalón Dama Entubado Guess T-9,Pantalón,Dama,Entubado,Guess,9,250,400,380,800,760,500,300,260
+V-0135,2026-09-21,Lunes,Entre semana,PAN-C-014,1,CLI-99B14CD2,VND-01,DET-0160,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0136,2026-09-22,Martes,Entre semana,PAN-D-004,1,CLI-52215798,VND-02,DET-0161,Pantalón Dama Entubado Levi's T-11,Pantalón,Dama,Entubado,Levi's,11,240,400,380,400,380,240,160,140
+V-0136,2026-09-22,Martes,Entre semana,PAN-D-020,1,CLI-52215798,VND-02,DET-0162,Pantalón Dama Entubado Guess T-7,Pantalón,Dama,Entubado,Guess,7,250,400,380,400,380,250,150,130
+V-0137,2026-09-22,Martes,Entre semana,PAN-D-028,1,CLI-52215798,VND-02,DET-0163,Pantalón Dama Acampanado Levi's T-11,Pantalón,Dama,Acampanado,Levi's,11,240,400,400,400,400,240,160,160
+V-0138,2026-09-22,Martes,Entre semana,PAN-D-001,1,CLI-52215798,VND-01,DET-0164,Pantalón Dama Entubado Levi's T-5,Pantalón,Dama,Entubado,Levi's,5,240,400,380,400,380,240,160,140
+V-0139,2026-09-22,Martes,Entre semana,PAN-C-016,1,CLI-52215798,VND-01,DET-0165,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0140,2026-09-22,Martes,Entre semana,PAN-D-035,1,CLI-3BFA5730,VND-02,DET-0166,Pantalón Dama Recto Oggi T-13,Pantalón,Dama,Recto,Oggi,13,190,400,400,400,400,190,210,210
+V-0141,2026-09-22,Martes,Entre semana,PAN-D-027,1,CLI-52215798,VND-02,DET-0167,Pantalón Dama Acampanado Levi's T-9,Pantalón,Dama,Acampanado,Levi's,9,240,400,400,400,400,240,160,160
+V-0142,2026-09-23,Miércoles,Entre semana,PAN-C-004,1,CLI-D9436FBF,VND-02,DET-0168,Pantalón Caballero Recto Marca_Simulada_A T-34,Pantalón,Caballero,Recto,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0143,2026-09-23,Miércoles,Entre semana,PAN-D-021,2,CLI-0A749A3D,VND-01,DET-0169,Pantalón Dama Entubado Guess T-9,Pantalón,Dama,Entubado,Guess,9,250,400,380,800,760,500,300,260
+V-0143,2026-09-23,Miércoles,Entre semana,PAN-D-009,1,CLI-0A749A3D,VND-01,DET-0170,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,9,190,400,380,400,380,190,210,190
+V-0144,2026-09-23,Miércoles,Entre semana,ACC-004,1,CLI-52215798,VND-01,DET-0171,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,20,20,8,12,12
+V-0144,2026-09-23,Miércoles,Entre semana,PAN-D-040,1,CLI-52215798,VND-01,DET-0172,Pantalón Dama Recto Levi's T-11,Pantalón,Dama,Recto,Levi's,11,240,400,400,400,400,240,160,160
+V-0145,2026-09-23,Miércoles,Entre semana,PAN-C-004,1,CLI-C4D9EC92,VND-02,DET-0173,Pantalón Caballero Recto Marca_Simulada_A T-34,Pantalón,Caballero,Recto,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0146,2026-09-24,Jueves,Entre semana,PAN-C-010,1,CLI-52215798,VND-01,DET-0174,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0147,2026-09-24,Jueves,Entre semana,PAN-C-022,1,CLI-52215798,VND-01,DET-0175,Pantalón Caballero Slim Marca_Simulada_B T-34,Pantalón,Caballero,Slim,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0148,2026-09-24,Jueves,Entre semana,PAN-D-017,1,CLI-52215798,VND-03,DET-0176,Pantalón Dama Entubado Zara T-13,Pantalón,Dama,Entubado,Zara,13,210,400,380,400,380,210,190,170
+V-0149,2026-09-24,Jueves,Entre semana,PAN-D-047,1,CLI-52215798,VND-02,DET-0177,Pantalón Dama Mom jean Zara T-13,Pantalón,Dama,Mom jean,Zara,13,210,400,400,400,400,210,190,190
+V-0150,2026-09-24,Jueves,Entre semana,PAN-D-034,1,CLI-52215798,VND-01,DET-0178,Pantalón Dama Recto Oggi T-11,Pantalón,Dama,Recto,Oggi,11,190,400,400,400,400,190,210,210
+V-0151,2026-09-24,Jueves,Entre semana,PAN-D-026,1,CLI-52215798,VND-03,DET-0179,Pantalón Dama Acampanado Levi's T-7,Pantalón,Dama,Acampanado,Levi's,7,240,400,400,400,400,240,160,160
+V-0152,2026-09-25,Viernes,Fin de semana,PAN-D-035,2,CLI-52215798,VND-01,DET-0180,Pantalón Dama Recto Oggi T-13,Pantalón,Dama,Recto,Oggi,13,190,400,400,800,800,380,420,420
+V-0153,2026-09-25,Viernes,Fin de semana,PAN-D-044,1,CLI-BB0BEAD9,VND-03,DET-0181,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0153,2026-09-25,Viernes,Fin de semana,PAN-D-036,1,CLI-BB0BEAD9,VND-03,DET-0182,Pantalón Dama Recto Oggi T-15,Pantalón,Dama,Recto,Oggi,15,190,400,400,400,400,190,210,210
+V-0154,2026-09-25,Viernes,Fin de semana,PAN-C-024,1,CLI-BE0ADD46,VND-02,DET-0183,Pantalón Caballero Slim Marca_Simulada_B T-38,Pantalón,Caballero,Slim,Marca_Simulada_B,38,235,400,400,400,400,235,165,165
+V-0155,2026-09-25,Viernes,Fin de semana,PAN-D-046,1,CLI-52215798,VND-01,DET-0184,Pantalón Dama Mom jean Zara T-11,Pantalón,Dama,Mom jean,Zara,11,210,400,400,400,400,210,190,190
+V-0156,2026-09-25,Viernes,Fin de semana,PAN-D-051,2,CLI-52215798,VND-01,DET-0185,Pantalón Dama Baggy Zara T-9,Pantalón,Dama,Baggy,Zara,9,210,400,400,800,800,420,380,380
+V-0157,2026-09-25,Viernes,Fin de semana,PAN-D-035,1,CLI-52215798,VND-01,DET-0186,Pantalón Dama Recto Oggi T-13,Pantalón,Dama,Recto,Oggi,13,190,400,400,400,400,190,210,210
+V-0157,2026-09-25,Viernes,Fin de semana,PAN-D-031,1,CLI-52215798,VND-01,DET-0187,Pantalón Dama Recto Oggi T-5,Pantalón,Dama,Recto,Oggi,5,190,400,400,400,400,190,210,210
+V-0158,2026-09-25,Viernes,Fin de semana,PAN-C-020,1,CLI-A60BB547,VND-01,DET-0188,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0159,2026-09-25,Viernes,Fin de semana,PAN-C-003,1,CLI-52215798,VND-01,DET-0189,Pantalón Caballero Recto Marca_Simulada_A T-32,Pantalón,Caballero,Recto,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0159,2026-09-25,Viernes,Fin de semana,PAN-D-032,1,CLI-52215798,VND-01,DET-0190,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0160,2026-09-25,Viernes,Fin de semana,PAN-D-031,1,CLI-52215798,VND-02,DET-0191,Pantalón Dama Recto Oggi T-5,Pantalón,Dama,Recto,Oggi,5,190,400,400,400,400,190,210,210
+V-0161,2026-09-26,Sábado,Fin de semana,PAN-C-016,1,CLI-138E1A44,VND-03,DET-0192,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0162,2026-09-26,Sábado,Fin de semana,PAN-C-004,1,CLI-86EEE4D0,VND-02,DET-0193,Pantalón Caballero Recto Marca_Simulada_A T-34,Pantalón,Caballero,Recto,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0163,2026-09-26,Sábado,Fin de semana,PAN-D-005,2,CLI-52215798,VND-02,DET-0194,Pantalón Dama Entubado Levi's T-13,Pantalón,Dama,Entubado,Levi's,13,240,400,380,800,760,480,320,280
+V-0163,2026-09-26,Sábado,Fin de semana,PAN-C-020,1,CLI-52215798,VND-02,DET-0195,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0164,2026-09-26,Sábado,Fin de semana,PAN-C-010,1,CLI-52215798,VND-03,DET-0196,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0165,2026-09-26,Sábado,Fin de semana,ACC-006,2,CLI-F5385F16,VND-03,DET-0197,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,130,130,56,74,74
+V-0166,2026-09-26,Sábado,Fin de semana,PAN-C-016,1,CLI-52215798,VND-02,DET-0198,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0167,2026-09-26,Sábado,Fin de semana,PAN-D-007,2,CLI-21856788,VND-01,DET-0199,Pantalón Dama Entubado Oggi T-5,Pantalón,Dama,Entubado,Oggi,5,190,400,380,800,760,380,420,380
+V-0167,2026-09-26,Sábado,Fin de semana,ACC-003,2,CLI-21856788,VND-01,DET-0200,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,60,60,24,36,36
+V-0168,2026-09-26,Sábado,Fin de semana,PAN-C-014,1,CLI-52215798,VND-02,DET-0201,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0168,2026-09-26,Sábado,Fin de semana,PAN-C-018,1,CLI-52215798,VND-02,DET-0202,Pantalón Caballero Slim Marca_Simulada_A T-38,Pantalón,Caballero,Slim,Marca_Simulada_A,38,220,400,400,400,400,220,180,180
+V-0169,2026-09-26,Sábado,Fin de semana,PAN-D-044,1,CLI-A60BB547,VND-02,DET-0203,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0170,2026-09-26,Sábado,Fin de semana,PAN-D-010,1,CLI-18242C67,VND-01,DET-0204,Pantalón Dama Entubado Oggi T-11,Pantalón,Dama,Entubado,Oggi,11,190,400,380,400,380,190,210,190
+V-0171,2026-09-26,Sábado,Fin de semana,ACC-005,1,CLI-138E1A44,VND-03,DET-0205,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,25,25,10,15,15
+V-0172,2026-09-26,Sábado,Fin de semana,PAN-C-009,1,CLI-1D85E562,VND-03,DET-0206,Pantalón Caballero Recto Marca_Simulada_B T-32,Pantalón,Caballero,Recto,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0172,2026-09-26,Sábado,Fin de semana,PAN-D-014,1,CLI-1D85E562,VND-03,DET-0207,Pantalón Dama Entubado Zara T-7,Pantalón,Dama,Entubado,Zara,7,210,400,380,400,380,210,190,170
+V-0173,2026-09-27,Domingo,Fin de semana,ACC-005,2,CLI-52215798,VND-02,DET-0208,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,50,50,20,30,30
+V-0174,2026-09-27,Domingo,Fin de semana,PAN-C-009,1,CLI-52215798,VND-03,DET-0209,Pantalón Caballero Recto Marca_Simulada_B T-32,Pantalón,Caballero,Recto,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0175,2026-09-27,Domingo,Fin de semana,PAN-C-017,1,CLI-52215798,VND-03,DET-0210,Pantalón Caballero Slim Marca_Simulada_A T-36,Pantalón,Caballero,Slim,Marca_Simulada_A,36,220,400,400,400,400,220,180,180
+V-0176,2026-09-27,Domingo,Fin de semana,PAN-C-010,1,CLI-52215798,VND-01,DET-0211,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0177,2026-09-27,Domingo,Fin de semana,PAN-D-044,1,CLI-52215798,VND-02,DET-0212,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0177,2026-09-27,Domingo,Fin de semana,PAN-C-012,1,CLI-52215798,VND-02,DET-0213,Pantalón Caballero Recto Marca_Simulada_B T-38,Pantalón,Caballero,Recto,Marca_Simulada_B,38,235,400,400,400,400,235,165,165
+V-0178,2026-09-27,Domingo,Fin de semana,PAN-D-020,1,CLI-52215798,VND-01,DET-0214,Pantalón Dama Entubado Guess T-7,Pantalón,Dama,Entubado,Guess,7,250,400,380,400,380,250,150,130
+V-0179,2026-09-27,Domingo,Fin de semana,PAN-D-038,1,CLI-52215798,VND-03,DET-0215,Pantalón Dama Recto Levi's T-7,Pantalón,Dama,Recto,Levi's,7,240,400,400,400,400,240,160,160
+V-0180,2026-09-27,Domingo,Fin de semana,PAN-D-050,1,CLI-7F24CA58,VND-02,DET-0216,Pantalón Dama Baggy Zara T-7,Pantalón,Dama,Baggy,Zara,7,210,400,400,400,400,210,190,190
+V-0181,2026-09-28,Lunes,Entre semana,PAN-C-002,1,CLI-6E4FCF26,VND-03,DET-0217,Pantalón Caballero Recto Marca_Simulada_A T-30,Pantalón,Caballero,Recto,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0182,2026-09-28,Lunes,Entre semana,PAN-D-028,1,CLI-52215798,VND-01,DET-0218,Pantalón Dama Acampanado Levi's T-11,Pantalón,Dama,Acampanado,Levi's,11,240,400,400,400,400,240,160,160
+V-0183,2026-09-28,Lunes,Entre semana,PAN-C-012,1,CLI-82F9E2EC,VND-03,DET-0219,Pantalón Caballero Recto Marca_Simulada_B T-38,Pantalón,Caballero,Recto,Marca_Simulada_B,38,235,400,400,400,400,235,165,165
+V-0184,2026-09-28,Lunes,Entre semana,ACC-006,4,CLI-52215798,VND-02,DET-0220,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,260,260,112,148,148
+V-0185,2026-09-29,Martes,Entre semana,PAN-C-020,1,CLI-52215798,VND-02,DET-0221,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0186,2026-09-29,Martes,Entre semana,PAN-C-014,1,CLI-3BFA5730,VND-01,DET-0222,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0186,2026-09-29,Martes,Entre semana,PAN-D-002,1,CLI-3BFA5730,VND-01,DET-0223,Pantalón Dama Entubado Levi's T-7,Pantalón,Dama,Entubado,Levi's,7,240,400,380,400,380,240,160,140
+V-0187,2026-09-29,Martes,Entre semana,ACC-002,1,CLI-A60BB547,VND-03,DET-0224,Diadema,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,20,50,50,50,50,20,30,30
+V-0187,2026-09-29,Martes,Entre semana,PAN-C-008,1,CLI-A60BB547,VND-03,DET-0225,Pantalón Caballero Recto Marca_Simulada_B T-30,Pantalón,Caballero,Recto,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0188,2026-09-29,Martes,Entre semana,ACC-001,1,CLI-52215798,VND-03,DET-0226,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,35,35,15,20,20
+V-0189,2026-09-29,Martes,Entre semana,PAN-D-052,1,CLI-52215798,VND-01,DET-0227,Pantalón Dama Baggy Zara T-11,Pantalón,Dama,Baggy,Zara,11,210,400,400,400,400,210,190,190
+V-0190,2026-09-30,Miércoles,Entre semana,PAN-D-047,1,CLI-2A2708AD,VND-02,DET-0228,Pantalón Dama Mom jean Zara T-13,Pantalón,Dama,Mom jean,Zara,13,210,400,400,400,400,210,190,190
+V-0190,2026-09-30,Miércoles,Entre semana,ACC-005,2,CLI-2A2708AD,VND-02,DET-0229,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,50,50,20,30,30
+V-0191,2026-09-30,Miércoles,Entre semana,ACC-006,1,CLI-138E1A44,VND-01,DET-0230,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,65,65,28,37,37
+V-0192,2026-09-30,Miércoles,Entre semana,PAN-D-016,1,CLI-3BFA5730,VND-02,DET-0231,Pantalón Dama Entubado Zara T-11,Pantalón,Dama,Entubado,Zara,11,210,400,380,400,380,210,190,170
+V-0193,2026-09-30,Miércoles,Entre semana,PAN-D-045,1,CLI-BEB53228,VND-03,DET-0232,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,9,210,400,400,400,400,210,190,190
+V-0194,2026-09-30,Miércoles,Entre semana,PAN-C-003,1,CLI-F5D391CB,VND-03,DET-0233,Pantalón Caballero Recto Marca_Simulada_A T-32,Pantalón,Caballero,Recto,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0195,2026-10-01,Jueves,Entre semana,PAN-D-027,1,CLI-52215798,VND-03,DET-0234,Pantalón Dama Acampanado Levi's T-9,Pantalón,Dama,Acampanado,Levi's,9,240,400,400,400,400,240,160,160
+V-0195,2026-10-01,Jueves,Entre semana,PAN-D-010,1,CLI-52215798,VND-03,DET-0235,Pantalón Dama Entubado Oggi T-11,Pantalón,Dama,Entubado,Oggi,11,190,400,380,400,380,190,210,190
+V-0196,2026-10-01,Jueves,Entre semana,PAN-D-005,1,CLI-52215798,VND-03,DET-0236,Pantalón Dama Entubado Levi's T-13,Pantalón,Dama,Entubado,Levi's,13,240,400,380,400,380,240,160,140
+V-0197,2026-10-01,Jueves,Entre semana,PAN-D-003,1,CLI-C4EC9F76,VND-01,DET-0237,Pantalón Dama Entubado Levi's T-9,Pantalón,Dama,Entubado,Levi's,9,240,400,380,400,380,240,160,140
+V-0198,2026-10-02,Viernes,Fin de semana,PAN-C-023,1,CLI-21856788,VND-01,DET-0238,Pantalón Caballero Slim Marca_Simulada_B T-36,Pantalón,Caballero,Slim,Marca_Simulada_B,36,235,400,400,400,400,235,165,165
+V-0199,2026-10-02,Viernes,Fin de semana,PAN-D-050,1,CLI-D9436FBF,VND-02,DET-0239,Pantalón Dama Baggy Zara T-7,Pantalón,Dama,Baggy,Zara,7,210,400,400,400,400,210,190,190
+V-0200,2026-10-02,Viernes,Fin de semana,PAN-D-013,1,CLI-4FA49B50,VND-03,DET-0240,Pantalón Dama Entubado Zara T-5,Pantalón,Dama,Entubado,Zara,5,210,400,380,400,380,210,190,170
+V-0201,2026-10-02,Viernes,Fin de semana,PAN-D-022,1,CLI-11F5F233,VND-02,DET-0241,Pantalón Dama Entubado Guess T-11,Pantalón,Dama,Entubado,Guess,11,250,400,380,400,380,250,150,130
+V-0202,2026-10-02,Viernes,Fin de semana,PAN-D-043,1,CLI-52215798,VND-02,DET-0242,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0203,2026-10-02,Viernes,Fin de semana,ACC-001,1,CLI-86EEE4D0,VND-01,DET-0243,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,35,35,15,20,20
+V-0204,2026-10-02,Viernes,Fin de semana,ACC-001,4,CLI-86EEE4D0,VND-01,DET-0244,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,140,140,60,80,80
+V-0205,2026-10-02,Viernes,Fin de semana,PAN-D-016,2,CLI-52215798,VND-02,DET-0245,Pantalón Dama Entubado Zara T-11,Pantalón,Dama,Entubado,Zara,11,210,400,380,800,760,420,380,340
+V-0206,2026-10-02,Viernes,Fin de semana,PAN-D-011,1,CLI-52215798,VND-01,DET-0246,Pantalón Dama Entubado Oggi T-13,Pantalón,Dama,Entubado,Oggi,13,190,400,380,400,380,190,210,190
+V-0207,2026-10-02,Viernes,Fin de semana,PAN-D-035,1,CLI-3BFA5730,VND-02,DET-0247,Pantalón Dama Recto Oggi T-13,Pantalón,Dama,Recto,Oggi,13,190,400,400,400,400,190,210,210
+V-0208,2026-10-02,Viernes,Fin de semana,PAN-D-006,2,CLI-EF924AAA,VND-03,DET-0248,Pantalón Dama Entubado Levi's T-15,Pantalón,Dama,Entubado,Levi's,15,240,400,380,800,760,480,320,280
+V-0209,2026-10-03,Sábado,Fin de semana,PAN-C-022,2,CLI-52215798,VND-01,DET-0249,Pantalón Caballero Slim Marca_Simulada_B T-34,Pantalón,Caballero,Slim,Marca_Simulada_B,34,235,400,400,800,800,470,330,330
+V-0210,2026-10-03,Sábado,Fin de semana,PAN-D-004,1,CLI-E7997ED3,VND-01,DET-0250,Pantalón Dama Entubado Levi's T-11,Pantalón,Dama,Entubado,Levi's,11,240,400,380,400,380,240,160,140
+V-0210,2026-10-03,Sábado,Fin de semana,PAN-D-036,1,CLI-E7997ED3,VND-01,DET-0251,Pantalón Dama Recto Oggi T-15,Pantalón,Dama,Recto,Oggi,15,190,400,400,400,400,190,210,210
+V-0211,2026-10-03,Sábado,Fin de semana,PAN-D-002,1,CLI-52215798,VND-01,DET-0252,Pantalón Dama Entubado Levi's T-7,Pantalón,Dama,Entubado,Levi's,7,240,400,380,400,380,240,160,140
+V-0212,2026-10-03,Sábado,Fin de semana,ACC-005,1,CLI-09F915CF,VND-02,DET-0253,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,25,25,10,15,15
+V-0212,2026-10-03,Sábado,Fin de semana,PAN-C-016,2,CLI-09F915CF,VND-02,DET-0254,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,800,800,440,360,360
+V-0213,2026-10-03,Sábado,Fin de semana,PAN-C-022,1,CLI-A60BB547,VND-03,DET-0255,Pantalón Caballero Slim Marca_Simulada_B T-34,Pantalón,Caballero,Slim,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0213,2026-10-03,Sábado,Fin de semana,PAN-C-020,1,CLI-A60BB547,VND-03,DET-0256,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0214,2026-10-03,Sábado,Fin de semana,PAN-C-010,1,CLI-BEB53228,VND-03,DET-0257,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0214,2026-10-03,Sábado,Fin de semana,PAN-D-001,1,CLI-BEB53228,VND-03,DET-0258,Pantalón Dama Entubado Levi's T-5,Pantalón,Dama,Entubado,Levi's,5,240,400,380,400,380,240,160,140
+V-0215,2026-10-03,Sábado,Fin de semana,PAN-D-006,1,CLI-52215798,VND-01,DET-0259,Pantalón Dama Entubado Levi's T-15,Pantalón,Dama,Entubado,Levi's,15,240,400,380,400,380,240,160,140
+V-0215,2026-10-03,Sábado,Fin de semana,PAN-D-033,1,CLI-52215798,VND-01,DET-0260,Pantalón Dama Recto Oggi T-9,Pantalón,Dama,Recto,Oggi,9,190,400,400,400,400,190,210,210
+V-0216,2026-10-03,Sábado,Fin de semana,PAN-D-052,1,CLI-05417498,VND-02,DET-0261,Pantalón Dama Baggy Zara T-11,Pantalón,Dama,Baggy,Zara,11,210,400,400,400,400,210,190,190
+V-0217,2026-10-04,Domingo,Fin de semana,PAN-C-006,1,CLI-11F5F233,VND-03,DET-0262,Pantalón Caballero Recto Marca_Simulada_A T-38,Pantalón,Caballero,Recto,Marca_Simulada_A,38,220,400,400,400,400,220,180,180
+V-0218,2026-10-04,Domingo,Fin de semana,ACC-005,1,CLI-52215798,VND-02,DET-0263,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,25,25,10,15,15
+V-0219,2026-10-04,Domingo,Fin de semana,PAN-D-021,1,CLI-52215798,VND-02,DET-0264,Pantalón Dama Entubado Guess T-9,Pantalón,Dama,Entubado,Guess,9,250,400,380,400,380,250,150,130
+V-0220,2026-10-04,Domingo,Fin de semana,PAN-D-023,1,CLI-C4D9EC92,VND-03,DET-0265,Pantalón Dama Entubado Guess T-13,Pantalón,Dama,Entubado,Guess,13,250,400,380,400,380,250,150,130
+V-0221,2026-10-04,Domingo,Fin de semana,PAN-C-004,1,CLI-52215798,VND-02,DET-0266,Pantalón Caballero Recto Marca_Simulada_A T-34,Pantalón,Caballero,Recto,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0222,2026-10-04,Domingo,Fin de semana,PAN-D-014,2,CLI-52215798,VND-03,DET-0267,Pantalón Dama Entubado Zara T-7,Pantalón,Dama,Entubado,Zara,7,210,400,380,800,760,420,380,340
+V-0223,2026-10-04,Domingo,Fin de semana,PAN-D-053,1,CLI-52215798,VND-01,DET-0268,Pantalón Dama Baggy Zara T-13,Pantalón,Dama,Baggy,Zara,13,210,400,400,400,400,210,190,190
+V-0224,2026-10-04,Domingo,Fin de semana,PAN-D-052,1,CLI-11F5F233,VND-03,DET-0269,Pantalón Dama Baggy Zara T-11,Pantalón,Dama,Baggy,Zara,11,210,400,400,400,400,210,190,190
+V-0225,2026-10-04,Domingo,Fin de semana,PAN-D-035,1,CLI-1D85E562,VND-02,DET-0270,Pantalón Dama Recto Oggi T-13,Pantalón,Dama,Recto,Oggi,13,190,400,400,400,400,190,210,210
+V-0226,2026-10-04,Domingo,Fin de semana,PAN-D-014,1,CLI-138E1A44,VND-03,DET-0271,Pantalón Dama Entubado Zara T-7,Pantalón,Dama,Entubado,Zara,7,210,400,380,400,380,210,190,170
+V-0227,2026-10-04,Domingo,Fin de semana,ACC-001,3,CLI-52215798,VND-01,DET-0272,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,105,105,45,60,60
+V-0227,2026-10-04,Domingo,Fin de semana,PAN-D-043,1,CLI-52215798,VND-01,DET-0273,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0228,2026-10-05,Lunes,Entre semana,PAN-D-007,1,CLI-52215798,VND-01,DET-0274,Pantalón Dama Entubado Oggi T-5,Pantalón,Dama,Entubado,Oggi,5,190,400,380,400,380,190,210,190
+V-0229,2026-10-05,Lunes,Entre semana,PAN-D-013,1,CLI-52215798,VND-02,DET-0275,Pantalón Dama Entubado Zara T-5,Pantalón,Dama,Entubado,Zara,5,210,400,380,400,380,210,190,170
+V-0230,2026-10-05,Lunes,Entre semana,PAN-D-027,1,CLI-4FCD1B5B,VND-01,DET-0276,Pantalón Dama Acampanado Levi's T-9,Pantalón,Dama,Acampanado,Levi's,9,240,400,400,400,400,240,160,160
+V-0231,2026-10-05,Lunes,Entre semana,PAN-D-049,1,CLI-138E1A44,VND-01,DET-0277,Pantalón Dama Baggy Zara T-5,Pantalón,Dama,Baggy,Zara,5,210,400,400,400,400,210,190,190
+V-0232,2026-10-05,Lunes,Entre semana,PAN-C-014,1,CLI-52215798,VND-03,DET-0278,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0233,2026-10-05,Lunes,Entre semana,ACC-006,3,CLI-52215798,VND-01,DET-0279,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,195,195,84,111,111
+V-0233,2026-10-05,Lunes,Entre semana,PAN-D-003,1,CLI-52215798,VND-01,DET-0280,Pantalón Dama Entubado Levi's T-9,Pantalón,Dama,Entubado,Levi's,9,240,400,380,400,380,240,160,140
+V-0234,2026-10-06,Martes,Entre semana,PAN-D-008,1,CLI-52215798,VND-01,DET-0281,Pantalón Dama Entubado Oggi T-7,Pantalón,Dama,Entubado,Oggi,7,190,400,380,400,380,190,210,190
+V-0235,2026-10-06,Martes,Entre semana,PAN-D-032,1,CLI-F5D391CB,VND-03,DET-0282,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0236,2026-10-06,Martes,Entre semana,PAN-D-032,1,CLI-52215798,VND-01,DET-0283,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0237,2026-10-07,Miércoles,Entre semana,PAN-D-052,1,CLI-52215798,VND-03,DET-0284,Pantalón Dama Baggy Zara T-11,Pantalón,Dama,Baggy,Zara,11,210,400,400,400,400,210,190,190
+V-0238,2026-10-07,Miércoles,Entre semana,PAN-D-050,1,CLI-D1902072,VND-03,DET-0285,Pantalón Dama Baggy Zara T-7,Pantalón,Dama,Baggy,Zara,7,210,400,400,400,400,210,190,190
+V-0239,2026-10-07,Miércoles,Entre semana,PAN-C-011,1,CLI-BB0BEAD9,VND-01,DET-0286,Pantalón Caballero Recto Marca_Simulada_B T-36,Pantalón,Caballero,Recto,Marca_Simulada_B,36,235,400,400,400,400,235,165,165
+V-0240,2026-10-07,Miércoles,Entre semana,PAN-D-043,1,CLI-52215798,VND-01,DET-0287,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0241,2026-10-07,Miércoles,Entre semana,PAN-D-022,1,CLI-BB0BEAD9,VND-01,DET-0288,Pantalón Dama Entubado Guess T-11,Pantalón,Dama,Entubado,Guess,11,250,400,380,400,380,250,150,130
+V-0242,2026-10-07,Miércoles,Entre semana,PAN-C-009,1,CLI-52215798,VND-02,DET-0289,Pantalón Caballero Recto Marca_Simulada_B T-32,Pantalón,Caballero,Recto,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0243,2026-10-08,Jueves,Entre semana,PAN-D-043,1,CLI-52215798,VND-01,DET-0290,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0244,2026-10-08,Jueves,Entre semana,PAN-D-045,1,CLI-52215798,VND-03,DET-0291,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,9,210,400,400,400,400,210,190,190
+V-0245,2026-10-08,Jueves,Entre semana,PAN-D-035,1,CLI-09F915CF,VND-01,DET-0292,Pantalón Dama Recto Oggi T-13,Pantalón,Dama,Recto,Oggi,13,190,400,400,400,400,190,210,210
+V-0246,2026-10-09,Viernes,Fin de semana,PAN-C-020,1,CLI-52215798,VND-01,DET-0293,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0247,2026-10-09,Viernes,Fin de semana,PAN-C-014,1,CLI-1D85E562,VND-02,DET-0294,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0248,2026-10-09,Viernes,Fin de semana,ACC-006,4,CLI-52215798,VND-03,DET-0295,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,260,260,112,148,148
+V-0248,2026-10-09,Viernes,Fin de semana,PAN-D-054,1,CLI-52215798,VND-03,DET-0296,Pantalón Dama Baggy Zara T-15,Pantalón,Dama,Baggy,Zara,15,210,400,400,400,400,210,190,190
+V-0249,2026-10-09,Viernes,Fin de semana,PAN-C-015,2,CLI-52215798,VND-02,DET-0297,Pantalón Caballero Slim Marca_Simulada_A T-32,Pantalón,Caballero,Slim,Marca_Simulada_A,32,220,400,400,800,800,440,360,360
+V-0250,2026-10-09,Viernes,Fin de semana,PAN-C-014,1,CLI-52215798,VND-02,DET-0298,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0250,2026-10-09,Viernes,Fin de semana,PAN-C-005,1,CLI-52215798,VND-02,DET-0299,Pantalón Caballero Recto Marca_Simulada_A T-36,Pantalón,Caballero,Recto,Marca_Simulada_A,36,220,400,400,400,400,220,180,180
+V-0251,2026-10-09,Viernes,Fin de semana,PAN-D-046,1,CLI-7F24CA58,VND-02,DET-0300,Pantalón Dama Mom jean Zara T-11,Pantalón,Dama,Mom jean,Zara,11,210,400,400,400,400,210,190,190
+V-0252,2026-10-09,Viernes,Fin de semana,PAN-D-043,1,CLI-52215798,VND-02,DET-0301,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0253,2026-10-09,Viernes,Fin de semana,PAN-D-008,1,CLI-99B14CD2,VND-03,DET-0302,Pantalón Dama Entubado Oggi T-7,Pantalón,Dama,Entubado,Oggi,7,190,400,380,400,380,190,210,190
+V-0254,2026-10-09,Viernes,Fin de semana,PAN-C-010,1,CLI-52215798,VND-02,DET-0303,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0255,2026-10-09,Viernes,Fin de semana,PAN-C-022,1,CLI-18242C67,VND-01,DET-0304,Pantalón Caballero Slim Marca_Simulada_B T-34,Pantalón,Caballero,Slim,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0256,2026-10-10,Sábado,Fin de semana,PAN-D-048,1,CLI-52215798,VND-02,DET-0305,Pantalón Dama Mom jean Zara T-15,Pantalón,Dama,Mom jean,Zara,15,210,400,400,400,400,210,190,190
+V-0257,2026-10-10,Sábado,Fin de semana,PAN-D-044,1,CLI-52215798,VND-01,DET-0306,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0257,2026-10-10,Sábado,Fin de semana,PAN-D-020,1,CLI-52215798,VND-01,DET-0307,Pantalón Dama Entubado Guess T-7,Pantalón,Dama,Entubado,Guess,7,250,400,380,400,380,250,150,130
+V-0258,2026-10-10,Sábado,Fin de semana,PAN-D-025,1,CLI-82F9E2EC,VND-01,DET-0308,Pantalón Dama Acampanado Levi's T-5,Pantalón,Dama,Acampanado,Levi's,5,240,400,400,400,400,240,160,160
+V-0258,2026-10-10,Sábado,Fin de semana,PAN-D-040,1,CLI-82F9E2EC,VND-01,DET-0309,Pantalón Dama Recto Levi's T-11,Pantalón,Dama,Recto,Levi's,11,240,400,400,400,400,240,160,160
+V-0259,2026-10-10,Sábado,Fin de semana,PAN-D-017,2,CLI-52215798,VND-02,DET-0310,Pantalón Dama Entubado Zara T-13,Pantalón,Dama,Entubado,Zara,13,210,400,380,800,760,420,380,340
+V-0259,2026-10-10,Sábado,Fin de semana,PAN-D-049,1,CLI-52215798,VND-02,DET-0311,Pantalón Dama Baggy Zara T-5,Pantalón,Dama,Baggy,Zara,5,210,400,400,400,400,210,190,190
+V-0260,2026-10-10,Sábado,Fin de semana,ACC-003,3,CLI-52215798,VND-01,DET-0312,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,90,90,36,54,54
+V-0261,2026-10-10,Sábado,Fin de semana,PAN-D-028,1,CLI-52215798,VND-01,DET-0313,Pantalón Dama Acampanado Levi's T-11,Pantalón,Dama,Acampanado,Levi's,11,240,400,400,400,400,240,160,160
+V-0262,2026-10-10,Sábado,Fin de semana,PAN-D-044,1,CLI-BB0BEAD9,VND-03,DET-0314,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0263,2026-10-10,Sábado,Fin de semana,PAN-C-021,1,CLI-05417498,VND-01,DET-0315,Pantalón Caballero Slim Marca_Simulada_B T-32,Pantalón,Caballero,Slim,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0263,2026-10-10,Sábado,Fin de semana,ACC-002,4,CLI-05417498,VND-01,DET-0316,Diadema,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,20,50,50,200,200,80,120,120
+V-0264,2026-10-10,Sábado,Fin de semana,PAN-D-047,2,CLI-52215798,VND-02,DET-0317,Pantalón Dama Mom jean Zara T-13,Pantalón,Dama,Mom jean,Zara,13,210,400,400,800,800,420,380,380
+V-0264,2026-10-10,Sábado,Fin de semana,PAN-D-044,2,CLI-52215798,VND-02,DET-0318,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,800,800,420,380,380
+V-0265,2026-10-10,Sábado,Fin de semana,ACC-004,3,CLI-138E1A44,VND-03,DET-0319,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,60,60,24,36,36
+V-0265,2026-10-10,Sábado,Fin de semana,PAN-D-019,1,CLI-138E1A44,VND-03,DET-0320,Pantalón Dama Entubado Guess T-5,Pantalón,Dama,Entubado,Guess,5,250,400,380,400,380,250,150,130
+V-0266,2026-10-10,Sábado,Fin de semana,ACC-004,4,CLI-11F5F233,VND-02,DET-0321,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,80,80,32,48,48
+V-0267,2026-10-11,Domingo,Fin de semana,PAN-C-015,1,CLI-0A749A3D,VND-01,DET-0322,Pantalón Caballero Slim Marca_Simulada_A T-32,Pantalón,Caballero,Slim,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0268,2026-10-11,Domingo,Fin de semana,PAN-D-022,1,CLI-52215798,VND-03,DET-0323,Pantalón Dama Entubado Guess T-11,Pantalón,Dama,Entubado,Guess,11,250,400,380,400,380,250,150,130
+V-0269,2026-10-11,Domingo,Fin de semana,PAN-D-047,1,CLI-52215798,VND-03,DET-0324,Pantalón Dama Mom jean Zara T-13,Pantalón,Dama,Mom jean,Zara,13,210,400,400,400,400,210,190,190
+V-0270,2026-10-11,Domingo,Fin de semana,PAN-D-044,1,CLI-52215798,VND-02,DET-0325,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0271,2026-10-11,Domingo,Fin de semana,PAN-D-044,1,CLI-52215798,VND-03,DET-0326,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0272,2026-10-11,Domingo,Fin de semana,PAN-C-010,2,CLI-11F5F233,VND-02,DET-0327,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,800,800,470,330,330
+V-0273,2026-10-11,Domingo,Fin de semana,PAN-D-001,1,CLI-C4D9EC92,VND-02,DET-0328,Pantalón Dama Entubado Levi's T-5,Pantalón,Dama,Entubado,Levi's,5,240,400,380,400,380,240,160,140
+V-0274,2026-10-11,Domingo,Fin de semana,PAN-C-003,1,CLI-82F9E2EC,VND-01,DET-0329,Pantalón Caballero Recto Marca_Simulada_A T-32,Pantalón,Caballero,Recto,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0275,2026-10-11,Domingo,Fin de semana,ACC-006,1,CLI-52215798,VND-02,DET-0330,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,65,65,28,37,37
+V-0276,2026-10-11,Domingo,Fin de semana,ACC-005,1,CLI-05417498,VND-01,DET-0331,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,25,25,10,15,15
+V-0276,2026-10-11,Domingo,Fin de semana,PAN-D-008,1,CLI-05417498,VND-01,DET-0332,Pantalón Dama Entubado Oggi T-7,Pantalón,Dama,Entubado,Oggi,7,190,400,380,400,380,190,210,190
+V-0277,2026-10-11,Domingo,Fin de semana,PAN-C-018,1,CLI-52215798,VND-01,DET-0333,Pantalón Caballero Slim Marca_Simulada_A T-38,Pantalón,Caballero,Slim,Marca_Simulada_A,38,220,400,400,400,400,220,180,180
+V-0278,2026-10-11,Domingo,Fin de semana,ACC-006,2,CLI-EF924AAA,VND-03,DET-0334,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,130,130,56,74,74
+V-0278,2026-10-11,Domingo,Fin de semana,ACC-005,1,CLI-EF924AAA,VND-03,DET-0335,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,25,25,10,15,15
+V-0279,2026-10-12,Lunes,Entre semana,PAN-C-022,1,CLI-52215798,VND-01,DET-0336,Pantalón Caballero Slim Marca_Simulada_B T-34,Pantalón,Caballero,Slim,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0280,2026-10-12,Lunes,Entre semana,PAN-D-053,1,CLI-52215798,VND-03,DET-0337,Pantalón Dama Baggy Zara T-13,Pantalón,Dama,Baggy,Zara,13,210,400,400,400,400,210,190,190
+V-0281,2026-10-12,Lunes,Entre semana,PAN-C-006,1,CLI-52215798,VND-01,DET-0338,Pantalón Caballero Recto Marca_Simulada_A T-38,Pantalón,Caballero,Recto,Marca_Simulada_A,38,220,400,400,400,400,220,180,180
+V-0282,2026-10-12,Lunes,Entre semana,PAN-C-001,1,CLI-52215798,VND-01,DET-0339,Pantalón Caballero Recto Marca_Simulada_A T-28,Pantalón,Caballero,Recto,Marca_Simulada_A,28,220,400,400,400,400,220,180,180
+V-0283,2026-10-12,Lunes,Entre semana,PAN-D-022,1,CLI-C4D9EC92,VND-01,DET-0340,Pantalón Dama Entubado Guess T-11,Pantalón,Dama,Entubado,Guess,11,250,400,380,400,380,250,150,130
+V-0284,2026-10-12,Lunes,Entre semana,PAN-D-011,1,CLI-99B14CD2,VND-03,DET-0341,Pantalón Dama Entubado Oggi T-13,Pantalón,Dama,Entubado,Oggi,13,190,400,380,400,380,190,210,190
+V-0285,2026-10-13,Martes,Entre semana,PAN-C-022,1,CLI-E7997ED3,VND-02,DET-0342,Pantalón Caballero Slim Marca_Simulada_B T-34,Pantalón,Caballero,Slim,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0285,2026-10-13,Martes,Entre semana,PAN-D-014,1,CLI-E7997ED3,VND-02,DET-0343,Pantalón Dama Entubado Zara T-7,Pantalón,Dama,Entubado,Zara,7,210,400,380,400,380,210,190,170
+V-0286,2026-10-13,Martes,Entre semana,PAN-D-008,2,CLI-52215798,VND-01,DET-0344,Pantalón Dama Entubado Oggi T-7,Pantalón,Dama,Entubado,Oggi,7,190,400,380,800,760,380,420,380
+V-0286,2026-10-13,Martes,Entre semana,PAN-C-021,1,CLI-52215798,VND-01,DET-0345,Pantalón Caballero Slim Marca_Simulada_B T-32,Pantalón,Caballero,Slim,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0287,2026-10-13,Martes,Entre semana,PAN-D-043,2,CLI-52215798,VND-02,DET-0346,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,800,800,420,380,380
+V-0288,2026-10-13,Martes,Entre semana,PAN-D-044,1,CLI-6E4FCF26,VND-02,DET-0347,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0289,2026-10-13,Martes,Entre semana,ACC-005,2,CLI-52215798,VND-02,DET-0348,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,50,50,20,30,30
+V-0290,2026-10-14,Miércoles,Entre semana,PAN-D-008,2,CLI-52215798,VND-03,DET-0349,Pantalón Dama Entubado Oggi T-7,Pantalón,Dama,Entubado,Oggi,7,190,400,380,800,760,380,420,380
+V-0291,2026-10-14,Miércoles,Entre semana,PAN-C-020,1,CLI-52215798,VND-01,DET-0350,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0292,2026-10-14,Miércoles,Entre semana,PAN-D-031,1,CLI-138E1A44,VND-02,DET-0351,Pantalón Dama Recto Oggi T-5,Pantalón,Dama,Recto,Oggi,5,190,400,400,400,400,190,210,210
+V-0293,2026-10-15,Jueves,Entre semana,PAN-D-004,1,CLI-52215798,VND-03,DET-0352,Pantalón Dama Entubado Levi's T-11,Pantalón,Dama,Entubado,Levi's,11,240,400,380,400,380,240,160,140
+V-0294,2026-10-15,Jueves,Entre semana,PAN-D-008,1,CLI-52215798,VND-03,DET-0353,Pantalón Dama Entubado Oggi T-7,Pantalón,Dama,Entubado,Oggi,7,190,400,380,400,380,190,210,190
+V-0295,2026-10-15,Jueves,Entre semana,PAN-D-015,1,CLI-EF924AAA,VND-02,DET-0354,Pantalón Dama Entubado Zara T-9,Pantalón,Dama,Entubado,Zara,9,210,400,380,400,380,210,190,170
+V-0296,2026-10-15,Jueves,Entre semana,PAN-D-023,1,CLI-05417498,VND-01,DET-0355,Pantalón Dama Entubado Guess T-13,Pantalón,Dama,Entubado,Guess,13,250,400,380,400,380,250,150,130
+V-0297,2026-10-15,Jueves,Entre semana,PAN-C-023,2,CLI-BE0ADD46,VND-01,DET-0356,Pantalón Caballero Slim Marca_Simulada_B T-36,Pantalón,Caballero,Slim,Marca_Simulada_B,36,235,400,400,800,800,470,330,330
+V-0298,2026-10-15,Jueves,Entre semana,PAN-D-021,1,CLI-52215798,VND-01,DET-0357,Pantalón Dama Entubado Guess T-9,Pantalón,Dama,Entubado,Guess,9,250,400,380,400,380,250,150,130
+V-0299,2026-10-16,Viernes,Fin de semana,PAN-C-009,1,CLI-A04AFD09,VND-01,DET-0358,Pantalón Caballero Recto Marca_Simulada_B T-32,Pantalón,Caballero,Recto,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0300,2026-10-16,Viernes,Fin de semana,PAN-C-002,1,CLI-BEB53228,VND-03,DET-0359,Pantalón Caballero Recto Marca_Simulada_A T-30,Pantalón,Caballero,Recto,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0301,2026-10-16,Viernes,Fin de semana,PAN-D-050,1,CLI-52215798,VND-01,DET-0360,Pantalón Dama Baggy Zara T-7,Pantalón,Dama,Baggy,Zara,7,210,400,400,400,400,210,190,190
+V-0302,2026-10-16,Viernes,Fin de semana,ACC-005,2,CLI-52215798,VND-02,DET-0361,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,10,25,25,50,50,20,30,30
+V-0303,2026-10-16,Viernes,Fin de semana,PAN-C-014,1,CLI-EF924AAA,VND-01,DET-0362,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0304,2026-10-16,Viernes,Fin de semana,PAN-D-016,1,CLI-52215798,VND-02,DET-0363,Pantalón Dama Entubado Zara T-11,Pantalón,Dama,Entubado,Zara,11,210,400,380,400,380,210,190,170
+V-0305,2026-10-16,Viernes,Fin de semana,PAN-D-045,1,CLI-BEB53228,VND-01,DET-0364,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,9,210,400,400,400,400,210,190,190
+V-0306,2026-10-16,Viernes,Fin de semana,PAN-D-054,1,CLI-05417498,VND-03,DET-0365,Pantalón Dama Baggy Zara T-15,Pantalón,Dama,Baggy,Zara,15,210,400,400,400,400,210,190,190
+V-0306,2026-10-16,Viernes,Fin de semana,ACC-001,1,CLI-05417498,VND-03,DET-0366,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,35,35,15,20,20
+V-0307,2026-10-16,Viernes,Fin de semana,PAN-C-003,1,CLI-52215798,VND-01,DET-0367,Pantalón Caballero Recto Marca_Simulada_A T-32,Pantalón,Caballero,Recto,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0308,2026-10-16,Viernes,Fin de semana,PAN-D-033,1,CLI-86EEE4D0,VND-02,DET-0368,Pantalón Dama Recto Oggi T-9,Pantalón,Dama,Recto,Oggi,9,190,400,400,400,400,190,210,210
+V-0309,2026-10-16,Viernes,Fin de semana,PAN-D-013,1,CLI-82F9E2EC,VND-02,DET-0369,Pantalón Dama Entubado Zara T-5,Pantalón,Dama,Entubado,Zara,5,210,400,380,400,380,210,190,170
+V-0310,2026-10-16,Viernes,Fin de semana,PAN-C-014,1,CLI-99B14CD2,VND-03,DET-0370,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0311,2026-10-17,Sábado,Fin de semana,ACC-003,3,CLI-3BFA5730,VND-02,DET-0371,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,90,90,36,54,54
+V-0311,2026-10-17,Sábado,Fin de semana,PAN-D-022,1,CLI-3BFA5730,VND-02,DET-0372,Pantalón Dama Entubado Guess T-11,Pantalón,Dama,Entubado,Guess,11,250,400,380,400,380,250,150,130
+V-0312,2026-10-17,Sábado,Fin de semana,PAN-C-022,1,CLI-18242C67,VND-03,DET-0373,Pantalón Caballero Slim Marca_Simulada_B T-34,Pantalón,Caballero,Slim,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0313,2026-10-17,Sábado,Fin de semana,PAN-C-002,1,CLI-4FCD1B5B,VND-01,DET-0374,Pantalón Caballero Recto Marca_Simulada_A T-30,Pantalón,Caballero,Recto,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0314,2026-10-17,Sábado,Fin de semana,PAN-C-008,2,CLI-D9436FBF,VND-02,DET-0375,Pantalón Caballero Recto Marca_Simulada_B T-30,Pantalón,Caballero,Recto,Marca_Simulada_B,30,235,400,400,800,800,470,330,330
+V-0314,2026-10-17,Sábado,Fin de semana,PAN-D-033,1,CLI-D9436FBF,VND-02,DET-0376,Pantalón Dama Recto Oggi T-9,Pantalón,Dama,Recto,Oggi,9,190,400,400,400,400,190,210,210
+V-0315,2026-10-17,Sábado,Fin de semana,PAN-D-045,1,CLI-D1902072,VND-03,DET-0377,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,9,210,400,400,400,400,210,190,190
+V-0316,2026-10-17,Sábado,Fin de semana,PAN-D-009,1,CLI-52215798,VND-01,DET-0378,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,9,190,400,380,400,380,190,210,190
+V-0317,2026-10-17,Sábado,Fin de semana,PAN-D-035,1,CLI-52215798,VND-01,DET-0379,Pantalón Dama Recto Oggi T-13,Pantalón,Dama,Recto,Oggi,13,190,400,400,400,400,190,210,210
+V-0317,2026-10-17,Sábado,Fin de semana,PAN-C-015,1,CLI-52215798,VND-01,DET-0380,Pantalón Caballero Slim Marca_Simulada_A T-32,Pantalón,Caballero,Slim,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0318,2026-10-17,Sábado,Fin de semana,ACC-004,2,CLI-52215798,VND-03,DET-0381,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,40,40,16,24,24
+V-0319,2026-10-17,Sábado,Fin de semana,PAN-C-022,1,CLI-52215798,VND-03,DET-0382,Pantalón Caballero Slim Marca_Simulada_B T-34,Pantalón,Caballero,Slim,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0320,2026-10-18,Domingo,Fin de semana,ACC-003,1,CLI-D1902072,VND-01,DET-0383,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,30,30,12,18,18
+V-0321,2026-10-18,Domingo,Fin de semana,PAN-C-015,1,CLI-0A749A3D,VND-02,DET-0384,Pantalón Caballero Slim Marca_Simulada_A T-32,Pantalón,Caballero,Slim,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0322,2026-10-18,Domingo,Fin de semana,PAN-D-004,1,CLI-09F915CF,VND-03,DET-0385,Pantalón Dama Entubado Levi's T-11,Pantalón,Dama,Entubado,Levi's,11,240,400,380,400,380,240,160,140
+V-0322,2026-10-18,Domingo,Fin de semana,PAN-D-042,1,CLI-09F915CF,VND-03,DET-0386,Pantalón Dama Recto Levi's T-15,Pantalón,Dama,Recto,Levi's,15,240,400,400,400,400,240,160,160
+V-0323,2026-10-18,Domingo,Fin de semana,PAN-C-006,1,CLI-52215798,VND-03,DET-0387,Pantalón Caballero Recto Marca_Simulada_A T-38,Pantalón,Caballero,Recto,Marca_Simulada_A,38,220,400,400,400,400,220,180,180
+V-0324,2026-10-18,Domingo,Fin de semana,PAN-D-047,1,CLI-BEB53228,VND-03,DET-0388,Pantalón Dama Mom jean Zara T-13,Pantalón,Dama,Mom jean,Zara,13,210,400,400,400,400,210,190,190
+V-0325,2026-10-18,Domingo,Fin de semana,PAN-C-021,1,CLI-52215798,VND-03,DET-0389,Pantalón Caballero Slim Marca_Simulada_B T-32,Pantalón,Caballero,Slim,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0326,2026-10-18,Domingo,Fin de semana,PAN-C-001,1,CLI-52215798,VND-03,DET-0390,Pantalón Caballero Recto Marca_Simulada_A T-28,Pantalón,Caballero,Recto,Marca_Simulada_A,28,220,400,400,400,400,220,180,180
+V-0327,2026-10-18,Domingo,Fin de semana,PAN-D-042,1,CLI-4FA49B50,VND-01,DET-0391,Pantalón Dama Recto Levi's T-15,Pantalón,Dama,Recto,Levi's,15,240,400,400,400,400,240,160,160
+V-0327,2026-10-18,Domingo,Fin de semana,PAN-C-019,1,CLI-4FA49B50,VND-01,DET-0392,Pantalón Caballero Slim Marca_Simulada_B T-28,Pantalón,Caballero,Slim,Marca_Simulada_B,28,235,400,400,400,400,235,165,165
+V-0328,2026-10-19,Lunes,Entre semana,PAN-C-014,1,CLI-138E1A44,VND-03,DET-0393,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0329,2026-10-19,Lunes,Entre semana,PAN-D-044,1,CLI-52215798,VND-01,DET-0394,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0330,2026-10-19,Lunes,Entre semana,PAN-C-006,1,CLI-05417498,VND-03,DET-0395,Pantalón Caballero Recto Marca_Simulada_A T-38,Pantalón,Caballero,Recto,Marca_Simulada_A,38,220,400,400,400,400,220,180,180
+V-0331,2026-10-20,Martes,Entre semana,PAN-D-013,2,CLI-C4D9EC92,VND-01,DET-0396,Pantalón Dama Entubado Zara T-5,Pantalón,Dama,Entubado,Zara,5,210,400,380,800,760,420,380,340
+V-0332,2026-10-20,Martes,Entre semana,PAN-C-021,1,CLI-E7997ED3,VND-01,DET-0397,Pantalón Caballero Slim Marca_Simulada_B T-32,Pantalón,Caballero,Slim,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0333,2026-10-20,Martes,Entre semana,PAN-D-001,1,CLI-52215798,VND-01,DET-0398,Pantalón Dama Entubado Levi's T-5,Pantalón,Dama,Entubado,Levi's,5,240,400,380,400,380,240,160,140
+V-0334,2026-10-21,Miércoles,Entre semana,PAN-D-025,2,CLI-52215798,VND-01,DET-0399,Pantalón Dama Acampanado Levi's T-5,Pantalón,Dama,Acampanado,Levi's,5,240,400,400,800,800,480,320,320
+V-0335,2026-10-21,Miércoles,Entre semana,ACC-004,3,CLI-52215798,VND-01,DET-0400,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,60,60,24,36,36
+V-0336,2026-10-21,Miércoles,Entre semana,PAN-D-054,1,CLI-4FA49B50,VND-01,DET-0401,Pantalón Dama Baggy Zara T-15,Pantalón,Dama,Baggy,Zara,15,210,400,400,400,400,210,190,190
+V-0337,2026-10-21,Miércoles,Entre semana,PAN-D-047,1,CLI-F5385F16,VND-03,DET-0402,Pantalón Dama Mom jean Zara T-13,Pantalón,Dama,Mom jean,Zara,13,210,400,400,400,400,210,190,190
+V-0337,2026-10-21,Miércoles,Entre semana,ACC-006,2,CLI-F5385F16,VND-03,DET-0403,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,130,130,56,74,74
+V-0338,2026-10-21,Miércoles,Entre semana,PAN-C-007,1,CLI-52215798,VND-02,DET-0404,Pantalón Caballero Recto Marca_Simulada_B T-28,Pantalón,Caballero,Recto,Marca_Simulada_B,28,235,400,400,400,400,235,165,165
+V-0339,2026-10-22,Jueves,Entre semana,PAN-C-010,1,CLI-52215798,VND-01,DET-0405,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,34,235,400,400,400,400,235,165,165
+V-0339,2026-10-22,Jueves,Entre semana,PAN-D-007,1,CLI-52215798,VND-01,DET-0406,Pantalón Dama Entubado Oggi T-5,Pantalón,Dama,Entubado,Oggi,5,190,400,380,400,380,190,210,190
+V-0340,2026-10-22,Jueves,Entre semana,ACC-002,2,CLI-52215798,VND-01,DET-0407,Diadema,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,20,50,50,100,100,40,60,60
+V-0341,2026-10-22,Jueves,Entre semana,PAN-D-016,1,CLI-52215798,VND-02,DET-0408,Pantalón Dama Entubado Zara T-11,Pantalón,Dama,Entubado,Zara,11,210,400,380,400,380,210,190,170
+V-0341,2026-10-22,Jueves,Entre semana,PAN-D-023,1,CLI-52215798,VND-02,DET-0409,Pantalón Dama Entubado Guess T-13,Pantalón,Dama,Entubado,Guess,13,250,400,380,400,380,250,150,130
+V-0342,2026-10-22,Jueves,Entre semana,PAN-D-010,1,CLI-52215798,VND-01,DET-0410,Pantalón Dama Entubado Oggi T-11,Pantalón,Dama,Entubado,Oggi,11,190,400,380,400,380,190,210,190
+V-0343,2026-10-22,Jueves,Entre semana,PAN-D-050,1,CLI-2A2708AD,VND-03,DET-0411,Pantalón Dama Baggy Zara T-7,Pantalón,Dama,Baggy,Zara,7,210,400,400,400,400,210,190,190
+V-0344,2026-10-22,Jueves,Entre semana,PAN-D-005,1,CLI-52215798,VND-01,DET-0412,Pantalón Dama Entubado Levi's T-13,Pantalón,Dama,Entubado,Levi's,13,240,400,380,400,380,240,160,140
+V-0345,2026-10-23,Viernes,Fin de semana,PAN-D-020,1,CLI-52215798,VND-03,DET-0413,Pantalón Dama Entubado Guess T-7,Pantalón,Dama,Entubado,Guess,7,250,400,380,400,380,250,150,130
+V-0346,2026-10-23,Viernes,Fin de semana,PAN-D-019,1,CLI-EF924AAA,VND-01,DET-0414,Pantalón Dama Entubado Guess T-5,Pantalón,Dama,Entubado,Guess,5,250,400,380,400,380,250,150,130
+V-0346,2026-10-23,Viernes,Fin de semana,PAN-D-040,1,CLI-EF924AAA,VND-01,DET-0415,Pantalón Dama Recto Levi's T-11,Pantalón,Dama,Recto,Levi's,11,240,400,400,400,400,240,160,160
+V-0347,2026-10-23,Viernes,Fin de semana,PAN-D-001,1,CLI-99B14CD2,VND-01,DET-0416,Pantalón Dama Entubado Levi's T-5,Pantalón,Dama,Entubado,Levi's,5,240,400,380,400,380,240,160,140
+V-0347,2026-10-23,Viernes,Fin de semana,PAN-D-019,1,CLI-99B14CD2,VND-01,DET-0417,Pantalón Dama Entubado Guess T-5,Pantalón,Dama,Entubado,Guess,5,250,400,380,400,380,250,150,130
+V-0348,2026-10-23,Viernes,Fin de semana,PAN-D-046,1,CLI-7F24CA58,VND-01,DET-0418,Pantalón Dama Mom jean Zara T-11,Pantalón,Dama,Mom jean,Zara,11,210,400,400,400,400,210,190,190
+V-0349,2026-10-23,Viernes,Fin de semana,PAN-C-006,1,CLI-21856788,VND-03,DET-0419,Pantalón Caballero Recto Marca_Simulada_A T-38,Pantalón,Caballero,Recto,Marca_Simulada_A,38,220,400,400,400,400,220,180,180
+V-0350,2026-10-23,Viernes,Fin de semana,PAN-D-008,1,CLI-52215798,VND-02,DET-0420,Pantalón Dama Entubado Oggi T-7,Pantalón,Dama,Entubado,Oggi,7,190,400,380,400,380,190,210,190
+V-0351,2026-10-23,Viernes,Fin de semana,PAN-D-025,1,CLI-2A2708AD,VND-03,DET-0421,Pantalón Dama Acampanado Levi's T-5,Pantalón,Dama,Acampanado,Levi's,5,240,400,400,400,400,240,160,160
+V-0352,2026-10-23,Viernes,Fin de semana,PAN-D-027,1,CLI-82F9E2EC,VND-03,DET-0422,Pantalón Dama Acampanado Levi's T-9,Pantalón,Dama,Acampanado,Levi's,9,240,400,400,400,400,240,160,160
+V-0352,2026-10-23,Viernes,Fin de semana,PAN-C-021,1,CLI-82F9E2EC,VND-03,DET-0423,Pantalón Caballero Slim Marca_Simulada_B T-32,Pantalón,Caballero,Slim,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0353,2026-10-23,Viernes,Fin de semana,PAN-C-023,1,CLI-F5D391CB,VND-03,DET-0424,Pantalón Caballero Slim Marca_Simulada_B T-36,Pantalón,Caballero,Slim,Marca_Simulada_B,36,235,400,400,400,400,235,165,165
+V-0354,2026-10-24,Sábado,Fin de semana,PAN-C-004,1,CLI-A04AFD09,VND-02,DET-0425,Pantalón Caballero Recto Marca_Simulada_A T-34,Pantalón,Caballero,Recto,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0354,2026-10-24,Sábado,Fin de semana,PAN-D-007,1,CLI-A04AFD09,VND-02,DET-0426,Pantalón Dama Entubado Oggi T-5,Pantalón,Dama,Entubado,Oggi,5,190,400,380,400,380,190,210,190
+V-0355,2026-10-24,Sábado,Fin de semana,PAN-D-020,1,CLI-52215798,VND-03,DET-0427,Pantalón Dama Entubado Guess T-7,Pantalón,Dama,Entubado,Guess,7,250,400,380,400,380,250,150,130
+V-0356,2026-10-24,Sábado,Fin de semana,PAN-C-014,1,CLI-52215798,VND-01,DET-0428,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,30,220,400,400,400,400,220,180,180
+V-0357,2026-10-24,Sábado,Fin de semana,PAN-D-048,2,CLI-52215798,VND-02,DET-0429,Pantalón Dama Mom jean Zara T-15,Pantalón,Dama,Mom jean,Zara,15,210,400,400,800,800,420,380,380
+V-0357,2026-10-24,Sábado,Fin de semana,PAN-D-044,1,CLI-52215798,VND-02,DET-0430,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0358,2026-10-24,Sábado,Fin de semana,PAN-D-019,1,CLI-09F915CF,VND-03,DET-0431,Pantalón Dama Entubado Guess T-5,Pantalón,Dama,Entubado,Guess,5,250,400,380,400,380,250,150,130
+V-0359,2026-10-24,Sábado,Fin de semana,PAN-D-009,1,CLI-52215798,VND-02,DET-0432,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,9,190,400,380,400,380,190,210,190
+V-0360,2026-10-24,Sábado,Fin de semana,ACC-003,2,CLI-52215798,VND-02,DET-0433,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,12,30,30,60,60,24,36,36
+V-0361,2026-10-24,Sábado,Fin de semana,PAN-D-034,1,CLI-11F5F233,VND-01,DET-0434,Pantalón Dama Recto Oggi T-11,Pantalón,Dama,Recto,Oggi,11,190,400,400,400,400,190,210,210
+V-0361,2026-10-24,Sábado,Fin de semana,PAN-D-027,1,CLI-11F5F233,VND-01,DET-0435,Pantalón Dama Acampanado Levi's T-9,Pantalón,Dama,Acampanado,Levi's,9,240,400,400,400,400,240,160,160
+V-0362,2026-10-24,Sábado,Fin de semana,PAN-D-040,2,CLI-52215798,VND-02,DET-0436,Pantalón Dama Recto Levi's T-11,Pantalón,Dama,Recto,Levi's,11,240,400,400,800,800,480,320,320
+V-0363,2026-10-24,Sábado,Fin de semana,PAN-D-016,1,CLI-52215798,VND-03,DET-0437,Pantalón Dama Entubado Zara T-11,Pantalón,Dama,Entubado,Zara,11,210,400,380,400,380,210,190,170
+V-0364,2026-10-25,Domingo,Fin de semana,ACC-004,3,CLI-99B14CD2,VND-03,DET-0438,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,60,60,24,36,36
+V-0364,2026-10-25,Domingo,Fin de semana,PAN-D-043,1,CLI-99B14CD2,VND-03,DET-0439,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0365,2026-10-25,Domingo,Fin de semana,PAN-D-033,1,CLI-A60BB547,VND-01,DET-0440,Pantalón Dama Recto Oggi T-9,Pantalón,Dama,Recto,Oggi,9,190,400,400,400,400,190,210,210
+V-0366,2026-10-25,Domingo,Fin de semana,PAN-D-020,1,CLI-99B14CD2,VND-01,DET-0441,Pantalón Dama Entubado Guess T-7,Pantalón,Dama,Entubado,Guess,7,250,400,380,400,380,250,150,130
+V-0367,2026-10-25,Domingo,Fin de semana,PAN-D-048,2,CLI-52215798,VND-02,DET-0442,Pantalón Dama Mom jean Zara T-15,Pantalón,Dama,Mom jean,Zara,15,210,400,400,800,800,420,380,380
+V-0368,2026-10-25,Domingo,Fin de semana,ACC-001,2,CLI-52215798,VND-03,DET-0443,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,70,70,30,40,40
+V-0369,2026-10-25,Domingo,Fin de semana,PAN-D-010,1,CLI-52215798,VND-01,DET-0444,Pantalón Dama Entubado Oggi T-11,Pantalón,Dama,Entubado,Oggi,11,190,400,380,400,380,190,210,190
+V-0370,2026-10-25,Domingo,Fin de semana,PAN-D-032,1,CLI-52215798,VND-02,DET-0445,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,7,190,400,400,400,400,190,210,210
+V-0371,2026-10-25,Domingo,Fin de semana,PAN-C-004,2,CLI-52215798,VND-02,DET-0446,Pantalón Caballero Recto Marca_Simulada_A T-34,Pantalón,Caballero,Recto,Marca_Simulada_A,34,220,400,400,800,800,440,360,360
+V-0371,2026-10-25,Domingo,Fin de semana,ACC-006,2,CLI-52215798,VND-02,DET-0447,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,28,65,65,130,130,56,74,74
+V-0372,2026-10-25,Domingo,Fin de semana,ACC-001,3,CLI-52215798,VND-02,DET-0448,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,105,105,45,60,60
+V-0373,2026-10-25,Domingo,Fin de semana,PAN-C-020,1,CLI-52215798,VND-02,DET-0449,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0374,2026-10-25,Domingo,Fin de semana,PAN-D-043,1,CLI-52215798,VND-01,DET-0450,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,5,210,400,400,400,400,210,190,190
+V-0374,2026-10-25,Domingo,Fin de semana,PAN-C-007,1,CLI-52215798,VND-01,DET-0451,Pantalón Caballero Recto Marca_Simulada_B T-28,Pantalón,Caballero,Recto,Marca_Simulada_B,28,235,400,400,400,400,235,165,165
+V-0375,2026-10-25,Domingo,Fin de semana,PAN-C-012,1,CLI-52215798,VND-01,DET-0452,Pantalón Caballero Recto Marca_Simulada_B T-38,Pantalón,Caballero,Recto,Marca_Simulada_B,38,235,400,400,400,400,235,165,165
+V-0376,2026-10-26,Lunes,Entre semana,ACC-004,1,CLI-86EEE4D0,VND-02,DET-0453,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,20,20,8,12,12
+V-0377,2026-10-26,Lunes,Entre semana,PAN-C-019,1,CLI-A60BB547,VND-01,DET-0454,Pantalón Caballero Slim Marca_Simulada_B T-28,Pantalón,Caballero,Slim,Marca_Simulada_B,28,235,400,400,400,400,235,165,165
+V-0378,2026-10-26,Lunes,Entre semana,PAN-D-030,1,CLI-52215798,VND-03,DET-0455,Pantalón Dama Acampanado Levi's T-15,Pantalón,Dama,Acampanado,Levi's,15,240,400,400,400,400,240,160,160
+V-0379,2026-10-26,Lunes,Entre semana,PAN-D-047,2,CLI-52215798,VND-02,DET-0456,Pantalón Dama Mom jean Zara T-13,Pantalón,Dama,Mom jean,Zara,13,210,400,400,800,800,420,380,380
+V-0380,2026-10-27,Martes,Entre semana,PAN-D-009,1,CLI-BB0BEAD9,VND-03,DET-0457,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,9,190,400,380,400,380,190,210,190
+V-0381,2026-10-27,Martes,Entre semana,PAN-D-053,2,CLI-52215798,VND-02,DET-0458,Pantalón Dama Baggy Zara T-13,Pantalón,Dama,Baggy,Zara,13,210,400,400,800,800,420,380,380
+V-0381,2026-10-27,Martes,Entre semana,ACC-001,3,CLI-52215798,VND-02,DET-0459,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,15,35,35,105,105,45,60,60
+V-0382,2026-10-27,Martes,Entre semana,PAN-C-021,1,CLI-52215798,VND-03,DET-0460,Pantalón Caballero Slim Marca_Simulada_B T-32,Pantalón,Caballero,Slim,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0383,2026-10-28,Miércoles,Entre semana,ACC-004,1,CLI-99B14CD2,VND-01,DET-0461,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,Única,8,20,20,20,20,8,12,12
+V-0384,2026-10-28,Miércoles,Entre semana,PAN-D-052,1,CLI-52215798,VND-01,DET-0462,Pantalón Dama Baggy Zara T-11,Pantalón,Dama,Baggy,Zara,11,210,400,400,400,400,210,190,190
+V-0385,2026-10-28,Miércoles,Entre semana,PAN-C-020,1,CLI-52215798,VND-03,DET-0463,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0386,2026-10-28,Miércoles,Entre semana,PAN-C-011,1,CLI-138E1A44,VND-02,DET-0464,Pantalón Caballero Recto Marca_Simulada_B T-36,Pantalón,Caballero,Recto,Marca_Simulada_B,36,235,400,400,400,400,235,165,165
+V-0387,2026-10-28,Miércoles,Entre semana,PAN-C-016,1,CLI-BB0BEAD9,VND-02,DET-0465,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,400,400,220,180,180
+V-0388,2026-10-29,Jueves,Entre semana,PAN-D-044,1,CLI-1D85E562,VND-03,DET-0466,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0389,2026-10-29,Jueves,Entre semana,PAN-C-015,1,CLI-52215798,VND-01,DET-0467,Pantalón Caballero Slim Marca_Simulada_A T-32,Pantalón,Caballero,Slim,Marca_Simulada_A,32,220,400,400,400,400,220,180,180
+V-0390,2026-10-29,Jueves,Entre semana,PAN-D-017,1,CLI-52215798,VND-03,DET-0468,Pantalón Dama Entubado Zara T-13,Pantalón,Dama,Entubado,Zara,13,210,400,380,400,380,210,190,170
+V-0391,2026-10-29,Jueves,Entre semana,PAN-D-012,2,CLI-52215798,VND-03,DET-0469,Pantalón Dama Entubado Oggi T-15,Pantalón,Dama,Entubado,Oggi,15,190,400,380,800,760,380,420,380
+V-0392,2026-10-29,Jueves,Entre semana,PAN-C-023,1,CLI-7F24CA58,VND-03,DET-0470,Pantalón Caballero Slim Marca_Simulada_B T-36,Pantalón,Caballero,Slim,Marca_Simulada_B,36,235,400,400,400,400,235,165,165
+V-0392,2026-10-29,Jueves,Entre semana,PAN-D-044,1,CLI-7F24CA58,VND-03,DET-0471,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,7,210,400,400,400,400,210,190,190
+V-0393,2026-10-30,Viernes,Fin de semana,PAN-D-006,1,CLI-138E1A44,VND-02,DET-0472,Pantalón Dama Entubado Levi's T-15,Pantalón,Dama,Entubado,Levi's,15,240,400,380,400,380,240,160,140
+V-0394,2026-10-30,Viernes,Fin de semana,PAN-C-016,2,CLI-21856788,VND-03,DET-0473,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,34,220,400,400,800,800,440,360,360
+V-0395,2026-10-30,Viernes,Fin de semana,PAN-C-011,1,CLI-E7997ED3,VND-01,DET-0474,Pantalón Caballero Recto Marca_Simulada_B T-36,Pantalón,Caballero,Recto,Marca_Simulada_B,36,235,400,400,400,400,235,165,165
+V-0396,2026-10-30,Viernes,Fin de semana,PAN-D-045,1,CLI-52215798,VND-01,DET-0475,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,9,210,400,400,400,400,210,190,190
+V-0396,2026-10-30,Viernes,Fin de semana,PAN-C-008,1,CLI-52215798,VND-01,DET-0476,Pantalón Caballero Recto Marca_Simulada_B T-30,Pantalón,Caballero,Recto,Marca_Simulada_B,30,235,400,400,400,400,235,165,165
+V-0397,2026-10-30,Viernes,Fin de semana,PAN-D-040,1,CLI-52215798,VND-01,DET-0477,Pantalón Dama Recto Levi's T-11,Pantalón,Dama,Recto,Levi's,11,240,400,400,400,400,240,160,160
+V-0398,2026-10-30,Viernes,Fin de semana,PAN-C-009,1,CLI-52215798,VND-02,DET-0478,Pantalón Caballero Recto Marca_Simulada_B T-32,Pantalón,Caballero,Recto,Marca_Simulada_B,32,235,400,400,400,400,235,165,165
+V-0399,2026-10-30,Viernes,Fin de semana,PAN-D-046,1,CLI-52215798,VND-03,DET-0479,Pantalón Dama Mom jean Zara T-11,Pantalón,Dama,Mom jean,Zara,11,210,400,400,400,400,210,190,190
+V-0400,2026-10-30,Viernes,Fin de semana,PAN-D-022,1,CLI-52215798,VND-01,DET-0480,Pantalón Dama Entubado Guess T-11,Pantalón,Dama,Entubado,Guess,11,250,400,380,400,380,250,150,130

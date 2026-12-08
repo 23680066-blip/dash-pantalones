@@ -1,0 +1,85 @@
+ID_Producto,Categoria,Genero,Corte,Marca,Origen_Marca,Talla,Nombre_Producto,Costo_Compra_Simulado,Precio_Habitual,Precio_Escenario_Promocion,Stock_Inicial,Entradas_Mercancia,Unidades_Vendidas,Stock_Final,Origen_Stock_Inicial,vendidas_calc,entradas_calc,stock_final_calc
+PAN-D-001,Pantalón,Dama,Entubado,Levi's,Negocio (real),5,Pantalón Dama Entubado Levi's T-5,240,400,380,13,,,,Negocio (referencia habitual total por talla),6,0,7
+PAN-D-002,Pantalón,Dama,Entubado,Levi's,Negocio (real),7,Pantalón Dama Entubado Levi's T-7,240,400,380,11,,,,Negocio (referencia habitual total por talla),4,0,7
+PAN-D-003,Pantalón,Dama,Entubado,Levi's,Negocio (real),9,Pantalón Dama Entubado Levi's T-9,240,400,380,18,,,,Negocio (referencia habitual total por talla),7,0,11
+PAN-D-004,Pantalón,Dama,Entubado,Levi's,Negocio (real),11,Pantalón Dama Entubado Levi's T-11,240,400,380,16,,,,Negocio (referencia habitual total por talla),6,0,10
+PAN-D-005,Pantalón,Dama,Entubado,Levi's,Negocio (real),13,Pantalón Dama Entubado Levi's T-13,240,400,380,11,,,,Negocio (referencia habitual total por talla),7,0,4
+PAN-D-006,Pantalón,Dama,Entubado,Levi's,Negocio (real),15,Pantalón Dama Entubado Levi's T-15,240,400,380,7,,,,Negocio (referencia habitual total por talla),4,0,3
+PAN-D-007,Pantalón,Dama,Entubado,Oggi,Negocio (real),5,Pantalón Dama Entubado Oggi T-5,190,400,380,14,,,,Negocio (referencia habitual total por talla),6,0,8
+PAN-D-008,Pantalón,Dama,Entubado,Oggi,Negocio (real),7,Pantalón Dama Entubado Oggi T-7,190,400,380,15,,,,Negocio (referencia habitual total por talla),10,0,5
+PAN-D-009,Pantalón,Dama,Entubado,Oggi,Negocio (real),9,Pantalón Dama Entubado Oggi T-9,190,400,380,17,,,,Negocio (referencia habitual total por talla),10,0,7
+PAN-D-010,Pantalón,Dama,Entubado,Oggi,Negocio (real),11,Pantalón Dama Entubado Oggi T-11,190,400,380,18,,,,Negocio (referencia habitual total por talla),6,0,12
+PAN-D-011,Pantalón,Dama,Entubado,Oggi,Negocio (real),13,Pantalón Dama Entubado Oggi T-13,190,400,380,12,,,,Negocio (referencia habitual total por talla),5,0,7
+PAN-D-012,Pantalón,Dama,Entubado,Oggi,Negocio (real),15,Pantalón Dama Entubado Oggi T-15,190,400,380,9,,,,Negocio (referencia habitual total por talla),3,0,6
+PAN-D-013,Pantalón,Dama,Entubado,Zara,Negocio (real),5,Pantalón Dama Entubado Zara T-5,210,400,380,12,,,,Negocio (referencia habitual total por talla),5,0,7
+PAN-D-014,Pantalón,Dama,Entubado,Zara,Negocio (real),7,Pantalón Dama Entubado Zara T-7,210,400,380,14,,,,Negocio (referencia habitual total por talla),6,0,8
+PAN-D-015,Pantalón,Dama,Entubado,Zara,Negocio (real),9,Pantalón Dama Entubado Zara T-9,210,400,380,18,,,,Negocio (referencia habitual total por talla),8,0,10
+PAN-D-016,Pantalón,Dama,Entubado,Zara,Negocio (real),11,Pantalón Dama Entubado Zara T-11,210,400,380,13,,,,Negocio (referencia habitual total por talla),7,0,6
+PAN-D-017,Pantalón,Dama,Entubado,Zara,Negocio (real),13,Pantalón Dama Entubado Zara T-13,210,400,380,16,,,,Negocio (referencia habitual total por talla),6,0,10
+PAN-D-018,Pantalón,Dama,Entubado,Zara,Negocio (real),15,Pantalón Dama Entubado Zara T-15,210,400,380,7,,,,Negocio (referencia habitual total por talla),3,0,4
+PAN-D-019,Pantalón,Dama,Entubado,Guess,Negocio (real),5,Pantalón Dama Entubado Guess T-5,250,400,380,11,,,,Negocio (referencia habitual total por talla),4,0,7
+PAN-D-020,Pantalón,Dama,Entubado,Guess,Negocio (real),7,Pantalón Dama Entubado Guess T-7,250,400,380,10,,,,Negocio (referencia habitual total por talla),6,0,4
+PAN-D-021,Pantalón,Dama,Entubado,Guess,Negocio (real),9,Pantalón Dama Entubado Guess T-9,250,400,380,17,,,,Negocio (referencia habitual total por talla),8,0,9
+PAN-D-022,Pantalón,Dama,Entubado,Guess,Negocio (real),11,Pantalón Dama Entubado Guess T-11,250,400,380,13,,,,Negocio (referencia habitual total por talla),8,0,5
+PAN-D-023,Pantalón,Dama,Entubado,Guess,Negocio (real),13,Pantalón Dama Entubado Guess T-13,250,400,380,11,,,,Negocio (referencia habitual total por talla),5,0,6
+PAN-D-024,Pantalón,Dama,Entubado,Guess,Negocio (real),15,Pantalón Dama Entubado Guess T-15,250,400,380,7,,,,Negocio (referencia habitual total por talla),1,0,6
+PAN-D-025,Pantalón,Dama,Acampanado,Levi's,Negocio (real),5,Pantalón Dama Acampanado Levi's T-5,240,400,400,2,,,,Simulado (total ~12 piezas distribuido entre tallas),6,9,5
+PAN-D-026,Pantalón,Dama,Acampanado,Levi's,Negocio (real),7,Pantalón Dama Acampanado Levi's T-7,240,400,400,2,,,,Simulado (total ~12 piezas distribuido entre tallas),1,0,1
+PAN-D-027,Pantalón,Dama,Acampanado,Levi's,Negocio (real),9,Pantalón Dama Acampanado Levi's T-9,240,400,400,2,,,,Simulado (total ~12 piezas distribuido entre tallas),6,6,2
+PAN-D-028,Pantalón,Dama,Acampanado,Levi's,Negocio (real),11,Pantalón Dama Acampanado Levi's T-11,240,400,400,3,,,,Simulado (total ~12 piezas distribuido entre tallas),4,3,2
+PAN-D-029,Pantalón,Dama,Acampanado,Levi's,Negocio (real),13,Pantalón Dama Acampanado Levi's T-13,240,400,400,2,,,,Simulado (total ~12 piezas distribuido entre tallas),3,5,4
+PAN-D-030,Pantalón,Dama,Acampanado,Levi's,Negocio (real),15,Pantalón Dama Acampanado Levi's T-15,240,400,400,1,,,,Simulado (total ~12 piezas distribuido entre tallas),5,6,2
+PAN-D-031,Pantalón,Dama,Recto,Oggi,Negocio (real - principal),5,Pantalón Dama Recto Oggi T-5,190,400,400,1,,,,Simulado (total 9 piezas Recto: 7 Oggi / 2 Levi's),3,6,4
+PAN-D-032,Pantalón,Dama,Recto,Oggi,Negocio (real - principal),7,Pantalón Dama Recto Oggi T-7,190,400,400,1,,,,Simulado (total 9 piezas Recto: 7 Oggi / 2 Levi's),12,15,4
+PAN-D-033,Pantalón,Dama,Recto,Oggi,Negocio (real - principal),9,Pantalón Dama Recto Oggi T-9,190,400,400,2,,,,Simulado (total 9 piezas Recto: 7 Oggi / 2 Levi's),6,6,2
+PAN-D-034,Pantalón,Dama,Recto,Oggi,Negocio (real - principal),11,Pantalón Dama Recto Oggi T-11,190,400,400,2,,,,Simulado (total 9 piezas Recto: 7 Oggi / 2 Levi's),4,7,5
+PAN-D-035,Pantalón,Dama,Recto,Oggi,Negocio (real - principal),13,Pantalón Dama Recto Oggi T-13,190,400,400,1,,,,Simulado (total 9 piezas Recto: 7 Oggi / 2 Levi's),9,11,3
+PAN-D-036,Pantalón,Dama,Recto,Oggi,Negocio (real - principal),15,Pantalón Dama Recto Oggi T-15,190,400,400,0,,,,Simulado (total 9 piezas Recto: 7 Oggi / 2 Levi's),2,5,3
+PAN-D-037,Pantalón,Dama,Recto,Levi's,Negocio (real - ocasional),5,Pantalón Dama Recto Levi's T-5,240,400,400,0,,,,"Simulado (presencia ocasional, parte de 9 piezas Recto)",0,0,0
+PAN-D-038,Pantalón,Dama,Recto,Levi's,Negocio (real - ocasional),7,Pantalón Dama Recto Levi's T-7,240,400,400,1,,,,"Simulado (presencia ocasional, parte de 9 piezas Recto)",1,0,0
+PAN-D-039,Pantalón,Dama,Recto,Levi's,Negocio (real - ocasional),9,Pantalón Dama Recto Levi's T-9,240,400,400,1,,,,"Simulado (presencia ocasional, parte de 9 piezas Recto)",0,0,1
+PAN-D-040,Pantalón,Dama,Recto,Levi's,Negocio (real - ocasional),11,Pantalón Dama Recto Levi's T-11,240,400,400,0,,,,"Simulado (presencia ocasional, parte de 9 piezas Recto)",7,11,4
+PAN-D-041,Pantalón,Dama,Recto,Levi's,Negocio (real - ocasional),13,Pantalón Dama Recto Levi's T-13,240,400,400,0,,,,"Simulado (presencia ocasional, parte de 9 piezas Recto)",0,0,0
+PAN-D-042,Pantalón,Dama,Recto,Levi's,Negocio (real - ocasional),15,Pantalón Dama Recto Levi's T-15,240,400,400,0,,,,"Simulado (presencia ocasional, parte de 9 piezas Recto)",2,7,5
+PAN-D-043,Pantalón,Dama,Mom jean,Zara,Negocio (real),5,Pantalón Dama Mom jean Zara T-5,210,400,400,4,,,,Simulado (total ~20 piezas distribuido entre tallas),13,14,5
+PAN-D-044,Pantalón,Dama,Mom jean,Zara,Negocio (real),7,Pantalón Dama Mom jean Zara T-7,210,400,400,4,,,,Simulado (total ~20 piezas distribuido entre tallas),15,16,5
+PAN-D-045,Pantalón,Dama,Mom jean,Zara,Negocio (real),9,Pantalón Dama Mom jean Zara T-9,210,400,400,4,,,,Simulado (total ~20 piezas distribuido entre tallas),10,9,3
+PAN-D-046,Pantalón,Dama,Mom jean,Zara,Negocio (real),11,Pantalón Dama Mom jean Zara T-11,210,400,400,5,,,,Simulado (total ~20 piezas distribuido entre tallas),6,5,4
+PAN-D-047,Pantalón,Dama,Mom jean,Zara,Negocio (real),13,Pantalón Dama Mom jean Zara T-13,210,400,400,2,,,,Simulado (total ~20 piezas distribuido entre tallas),9,9,2
+PAN-D-048,Pantalón,Dama,Mom jean,Zara,Negocio (real),15,Pantalón Dama Mom jean Zara T-15,210,400,400,1,,,,Simulado (total ~20 piezas distribuido entre tallas),6,9,4
+PAN-D-049,Pantalón,Dama,Baggy,Zara,Negocio (real),5,Pantalón Dama Baggy Zara T-5,210,400,400,2,,,,Simulado (total ~20 piezas distribuido entre tallas),5,8,5
+PAN-D-050,Pantalón,Dama,Baggy,Zara,Negocio (real),7,Pantalón Dama Baggy Zara T-7,210,400,400,4,,,,Simulado (total ~20 piezas distribuido entre tallas),5,3,2
+PAN-D-051,Pantalón,Dama,Baggy,Zara,Negocio (real),9,Pantalón Dama Baggy Zara T-9,210,400,400,5,,,,Simulado (total ~20 piezas distribuido entre tallas),5,0,0
+PAN-D-052,Pantalón,Dama,Baggy,Zara,Negocio (real),11,Pantalón Dama Baggy Zara T-11,210,400,400,6,,,,Simulado (total ~20 piezas distribuido entre tallas),7,6,5
+PAN-D-053,Pantalón,Dama,Baggy,Zara,Negocio (real),13,Pantalón Dama Baggy Zara T-13,210,400,400,2,,,,Simulado (total ~20 piezas distribuido entre tallas),6,8,4
+PAN-D-054,Pantalón,Dama,Baggy,Zara,Negocio (real),15,Pantalón Dama Baggy Zara T-15,210,400,400,1,,,,Simulado (total ~20 piezas distribuido entre tallas),3,6,4
+PAN-C-001,Pantalón,Caballero,Recto,Marca_Simulada_A,Simulado / Pendiente de confirmación,28,Pantalón Caballero Recto Marca_Simulada_A T-28,220,400,400,6,,,,Simulado / Pendiente de confirmación,6,0,0
+PAN-C-002,Pantalón,Caballero,Recto,Marca_Simulada_A,Simulado / Pendiente de confirmación,30,Pantalón Caballero Recto Marca_Simulada_A T-30,220,400,400,10,,,,Simulado / Pendiente de confirmación,8,0,2
+PAN-C-003,Pantalón,Caballero,Recto,Marca_Simulada_A,Simulado / Pendiente de confirmación,32,Pantalón Caballero Recto Marca_Simulada_A T-32,220,400,400,12,,,,Simulado / Pendiente de confirmación,9,0,3
+PAN-C-004,Pantalón,Caballero,Recto,Marca_Simulada_A,Simulado / Pendiente de confirmación,34,Pantalón Caballero Recto Marca_Simulada_A T-34,220,400,400,12,,,,Simulado / Pendiente de confirmación,8,0,4
+PAN-C-005,Pantalón,Caballero,Recto,Marca_Simulada_A,Simulado / Pendiente de confirmación,36,Pantalón Caballero Recto Marca_Simulada_A T-36,220,400,400,7,,,,Simulado / Pendiente de confirmación,4,0,3
+PAN-C-006,Pantalón,Caballero,Recto,Marca_Simulada_A,Simulado / Pendiente de confirmación,38,Pantalón Caballero Recto Marca_Simulada_A T-38,220,400,400,6,,,,Simulado / Pendiente de confirmación,5,0,1
+PAN-C-007,Pantalón,Caballero,Recto,Marca_Simulada_B,Simulado / Pendiente de confirmación,28,Pantalón Caballero Recto Marca_Simulada_B T-28,235,400,400,5,,,,Simulado / Pendiente de confirmación,4,0,1
+PAN-C-008,Pantalón,Caballero,Recto,Marca_Simulada_B,Simulado / Pendiente de confirmación,30,Pantalón Caballero Recto Marca_Simulada_B T-30,235,400,400,9,,,,Simulado / Pendiente de confirmación,7,0,2
+PAN-C-009,Pantalón,Caballero,Recto,Marca_Simulada_B,Simulado / Pendiente de confirmación,32,Pantalón Caballero Recto Marca_Simulada_B T-32,235,400,400,13,,,,Simulado / Pendiente de confirmación,5,0,8
+PAN-C-010,Pantalón,Caballero,Recto,Marca_Simulada_B,Simulado / Pendiente de confirmación,34,Pantalón Caballero Recto Marca_Simulada_B T-34,235,400,400,12,,,,Simulado / Pendiente de confirmación,14,5,3
+PAN-C-011,Pantalón,Caballero,Recto,Marca_Simulada_B,Simulado / Pendiente de confirmación,36,Pantalón Caballero Recto Marca_Simulada_B T-36,235,400,400,5,,,,Simulado / Pendiente de confirmación,3,0,2
+PAN-C-012,Pantalón,Caballero,Recto,Marca_Simulada_B,Simulado / Pendiente de confirmación,38,Pantalón Caballero Recto Marca_Simulada_B T-38,235,400,400,8,,,,Simulado / Pendiente de confirmación,3,0,5
+PAN-C-013,Pantalón,Caballero,Slim,Marca_Simulada_A,Simulado / Pendiente de confirmación,28,Pantalón Caballero Slim Marca_Simulada_A T-28,220,400,400,9,,,,Simulado / Pendiente de confirmación,3,0,6
+PAN-C-014,Pantalón,Caballero,Slim,Marca_Simulada_A,Simulado / Pendiente de confirmación,30,Pantalón Caballero Slim Marca_Simulada_A T-30,220,400,400,11,,,,Simulado / Pendiente de confirmación,11,0,0
+PAN-C-015,Pantalón,Caballero,Slim,Marca_Simulada_A,Simulado / Pendiente de confirmación,32,Pantalón Caballero Slim Marca_Simulada_A T-32,220,400,400,12,,,,Simulado / Pendiente de confirmación,8,0,4
+PAN-C-016,Pantalón,Caballero,Slim,Marca_Simulada_A,Simulado / Pendiente de confirmación,34,Pantalón Caballero Slim Marca_Simulada_A T-34,220,400,400,12,,,,Simulado / Pendiente de confirmación,12,0,0
+PAN-C-017,Pantalón,Caballero,Slim,Marca_Simulada_A,Simulado / Pendiente de confirmación,36,Pantalón Caballero Slim Marca_Simulada_A T-36,220,400,400,5,,,,Simulado / Pendiente de confirmación,2,0,3
+PAN-C-018,Pantalón,Caballero,Slim,Marca_Simulada_A,Simulado / Pendiente de confirmación,38,Pantalón Caballero Slim Marca_Simulada_A T-38,220,400,400,4,,,,Simulado / Pendiente de confirmación,3,0,1
+PAN-C-019,Pantalón,Caballero,Slim,Marca_Simulada_B,Simulado / Pendiente de confirmación,28,Pantalón Caballero Slim Marca_Simulada_B T-28,235,400,400,5,,,,Simulado / Pendiente de confirmación,2,0,3
+PAN-C-020,Pantalón,Caballero,Slim,Marca_Simulada_B,Simulado / Pendiente de confirmación,30,Pantalón Caballero Slim Marca_Simulada_B T-30,235,400,400,10,,,,Simulado / Pendiente de confirmación,10,0,0
+PAN-C-021,Pantalón,Caballero,Slim,Marca_Simulada_B,Simulado / Pendiente de confirmación,32,Pantalón Caballero Slim Marca_Simulada_B T-32,235,400,400,12,,,,Simulado / Pendiente de confirmación,7,0,5
+PAN-C-022,Pantalón,Caballero,Slim,Marca_Simulada_B,Simulado / Pendiente de confirmación,34,Pantalón Caballero Slim Marca_Simulada_B T-34,235,400,400,9,,,,Simulado / Pendiente de confirmación,9,0,0
+PAN-C-023,Pantalón,Caballero,Slim,Marca_Simulada_B,Simulado / Pendiente de confirmación,36,Pantalón Caballero Slim Marca_Simulada_B T-36,235,400,400,6,,,,Simulado / Pendiente de confirmación,6,0,0
+PAN-C-024,Pantalón,Caballero,Slim,Marca_Simulada_B,Simulado / Pendiente de confirmación,38,Pantalón Caballero Slim Marca_Simulada_B T-38,235,400,400,7,,,,Simulado / Pendiente de confirmación,2,0,5
+ACC-001,Accesorio,Unisex / N/A,,Accesorio_Simulado,Simulado (ejemplo de accesorio),Única,Moño,15,35,35,35,,,,Simulado (ejemplo de accesorio),26,0,9
+ACC-002,Accesorio,Unisex / N/A,,Accesorio_Simulado,Simulado (ejemplo de accesorio),Única,Diadema,20,50,50,30,,,,Simulado (ejemplo de accesorio),14,0,16
+ACC-003,Accesorio,Unisex / N/A,,Accesorio_Simulado,Simulado (ejemplo de accesorio),Única,Pinza para cabello,12,30,30,40,,,,Simulado (ejemplo de accesorio),25,0,15
+ACC-004,Accesorio,Unisex / N/A,,Accesorio_Simulado,Simulado (ejemplo de accesorio),Única,Donita para el cabello,8,20,20,45,,,,Simulado (ejemplo de accesorio),25,0,20
+ACC-005,Accesorio,Unisex / N/A,,Accesorio_Simulado,Simulado (ejemplo de accesorio),Única,Pasadores,10,25,25,35,,,,Simulado (ejemplo de accesorio),22,0,13
+ACC-006,Accesorio,Unisex / N/A,,Accesorio_Simulado,Simulado (ejemplo de accesorio),Única,Artículo de capibara,28,65,65,30,,,,Simulado (ejemplo de accesorio),35,7,2

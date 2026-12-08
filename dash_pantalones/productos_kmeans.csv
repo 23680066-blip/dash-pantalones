@@ -1,0 +1,82 @@
+ID_Producto,Nombre_Producto,Categoria,Genero,Corte,Marca,unid,ing,util,lineas,precio_medio,cluster
+ACC-001,Moño,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,26,910,520,12,35.0,2
+ACC-002,Diadema,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,14,700,420,7,50.0,2
+ACC-003,Pinza para cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,25,750,450,13,30.0,2
+ACC-004,Donita para el cabello,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,25,500,300,12,20.0,2
+ACC-005,Pasadores,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,22,550,330,13,25.0,2
+ACC-006,Artículo de capibara,Accesorio,Unisex / N/A,N/A (no aplica),Accesorio_Simulado,35,2275,1295,17,65.0,2
+PAN-C-001,Pantalón Caballero Recto Marca_Simulada_A T-28,Pantalón,Caballero,Recto,Marca_Simulada_A,6,2400,1080,5,400.0,0
+PAN-C-002,Pantalón Caballero Recto Marca_Simulada_A T-30,Pantalón,Caballero,Recto,Marca_Simulada_A,8,3200,1440,6,400.0,1
+PAN-C-003,Pantalón Caballero Recto Marca_Simulada_A T-32,Pantalón,Caballero,Recto,Marca_Simulada_A,9,3600,1620,8,400.0,1
+PAN-C-004,Pantalón Caballero Recto Marca_Simulada_A T-34,Pantalón,Caballero,Recto,Marca_Simulada_A,8,3200,1440,7,400.0,1
+PAN-C-005,Pantalón Caballero Recto Marca_Simulada_A T-36,Pantalón,Caballero,Recto,Marca_Simulada_A,4,1600,720,4,400.0,0
+PAN-C-006,Pantalón Caballero Recto Marca_Simulada_A T-38,Pantalón,Caballero,Recto,Marca_Simulada_A,5,2000,900,5,400.0,0
+PAN-C-007,Pantalón Caballero Recto Marca_Simulada_B T-28,Pantalón,Caballero,Recto,Marca_Simulada_B,4,1600,660,4,400.0,0
+PAN-C-008,Pantalón Caballero Recto Marca_Simulada_B T-30,Pantalón,Caballero,Recto,Marca_Simulada_B,7,2800,1155,6,400.0,0
+PAN-C-009,Pantalón Caballero Recto Marca_Simulada_B T-32,Pantalón,Caballero,Recto,Marca_Simulada_B,5,2000,825,5,400.0,0
+PAN-C-010,Pantalón Caballero Recto Marca_Simulada_B T-34,Pantalón,Caballero,Recto,Marca_Simulada_B,14,5600,2310,13,400.0,1
+PAN-C-011,Pantalón Caballero Recto Marca_Simulada_B T-36,Pantalón,Caballero,Recto,Marca_Simulada_B,3,1200,495,3,400.0,0
+PAN-C-012,Pantalón Caballero Recto Marca_Simulada_B T-38,Pantalón,Caballero,Recto,Marca_Simulada_B,3,1200,495,3,400.0,0
+PAN-C-013,Pantalón Caballero Slim Marca_Simulada_A T-28,Pantalón,Caballero,Slim,Marca_Simulada_A,3,1200,540,3,400.0,0
+PAN-C-014,Pantalón Caballero Slim Marca_Simulada_A T-30,Pantalón,Caballero,Slim,Marca_Simulada_A,11,4400,1980,11,400.0,1
+PAN-C-015,Pantalón Caballero Slim Marca_Simulada_A T-32,Pantalón,Caballero,Slim,Marca_Simulada_A,8,3200,1440,7,400.0,1
+PAN-C-016,Pantalón Caballero Slim Marca_Simulada_A T-34,Pantalón,Caballero,Slim,Marca_Simulada_A,12,4800,2160,10,400.0,1
+PAN-C-017,Pantalón Caballero Slim Marca_Simulada_A T-36,Pantalón,Caballero,Slim,Marca_Simulada_A,2,800,360,2,400.0,0
+PAN-C-018,Pantalón Caballero Slim Marca_Simulada_A T-38,Pantalón,Caballero,Slim,Marca_Simulada_A,3,1200,540,3,400.0,0
+PAN-C-019,Pantalón Caballero Slim Marca_Simulada_B T-28,Pantalón,Caballero,Slim,Marca_Simulada_B,2,800,330,2,400.0,0
+PAN-C-020,Pantalón Caballero Slim Marca_Simulada_B T-30,Pantalón,Caballero,Slim,Marca_Simulada_B,10,4000,1650,10,400.0,1
+PAN-C-021,Pantalón Caballero Slim Marca_Simulada_B T-32,Pantalón,Caballero,Slim,Marca_Simulada_B,7,2800,1155,7,400.0,0
+PAN-C-022,Pantalón Caballero Slim Marca_Simulada_B T-34,Pantalón,Caballero,Slim,Marca_Simulada_B,9,3600,1485,8,400.0,1
+PAN-C-023,Pantalón Caballero Slim Marca_Simulada_B T-36,Pantalón,Caballero,Slim,Marca_Simulada_B,6,2400,990,5,400.0,0
+PAN-C-024,Pantalón Caballero Slim Marca_Simulada_B T-38,Pantalón,Caballero,Slim,Marca_Simulada_B,2,800,330,2,400.0,0
+PAN-D-001,Pantalón Dama Entubado Levi's T-5,Pantalón,Dama,Entubado,Levi's,6,2400,960,6,400.0,0
+PAN-D-002,Pantalón Dama Entubado Levi's T-7,Pantalón,Dama,Entubado,Levi's,4,1600,640,4,400.0,0
+PAN-D-003,Pantalón Dama Entubado Levi's T-9,Pantalón,Dama,Entubado,Levi's,7,2800,1120,6,400.0,0
+PAN-D-004,Pantalón Dama Entubado Levi's T-11,Pantalón,Dama,Entubado,Levi's,6,2400,960,6,400.0,0
+PAN-D-005,Pantalón Dama Entubado Levi's T-13,Pantalón,Dama,Entubado,Levi's,7,2800,1120,6,400.0,0
+PAN-D-006,Pantalón Dama Entubado Levi's T-15,Pantalón,Dama,Entubado,Levi's,4,1600,640,3,400.0,0
+PAN-D-007,Pantalón Dama Entubado Oggi T-5,Pantalón,Dama,Entubado,Oggi,6,2400,1260,5,400.0,0
+PAN-D-008,Pantalón Dama Entubado Oggi T-7,Pantalón,Dama,Entubado,Oggi,10,4000,2100,8,400.0,1
+PAN-D-009,Pantalón Dama Entubado Oggi T-9,Pantalón,Dama,Entubado,Oggi,10,4000,2100,9,400.0,1
+PAN-D-010,Pantalón Dama Entubado Oggi T-11,Pantalón,Dama,Entubado,Oggi,6,2400,1260,6,400.0,0
+PAN-D-011,Pantalón Dama Entubado Oggi T-13,Pantalón,Dama,Entubado,Oggi,5,2000,1050,4,400.0,0
+PAN-D-012,Pantalón Dama Entubado Oggi T-15,Pantalón,Dama,Entubado,Oggi,3,1200,630,2,400.0,0
+PAN-D-013,Pantalón Dama Entubado Zara T-5,Pantalón,Dama,Entubado,Zara,5,2000,950,4,400.0,0
+PAN-D-014,Pantalón Dama Entubado Zara T-7,Pantalón,Dama,Entubado,Zara,6,2400,1140,5,400.0,0
+PAN-D-015,Pantalón Dama Entubado Zara T-9,Pantalón,Dama,Entubado,Zara,8,3200,1520,5,400.0,1
+PAN-D-016,Pantalón Dama Entubado Zara T-11,Pantalón,Dama,Entubado,Zara,7,2800,1330,6,400.0,0
+PAN-D-017,Pantalón Dama Entubado Zara T-13,Pantalón,Dama,Entubado,Zara,6,2400,1140,5,400.0,0
+PAN-D-018,Pantalón Dama Entubado Zara T-15,Pantalón,Dama,Entubado,Zara,3,1200,570,3,400.0,0
+PAN-D-019,Pantalón Dama Entubado Guess T-5,Pantalón,Dama,Entubado,Guess,4,1600,600,4,400.0,0
+PAN-D-020,Pantalón Dama Entubado Guess T-7,Pantalón,Dama,Entubado,Guess,6,2400,900,6,400.0,0
+PAN-D-021,Pantalón Dama Entubado Guess T-9,Pantalón,Dama,Entubado,Guess,8,3200,1200,6,400.0,0
+PAN-D-022,Pantalón Dama Entubado Guess T-11,Pantalón,Dama,Entubado,Guess,8,3200,1200,8,400.0,0
+PAN-D-023,Pantalón Dama Entubado Guess T-13,Pantalón,Dama,Entubado,Guess,5,2000,750,4,400.0,0
+PAN-D-024,Pantalón Dama Entubado Guess T-15,Pantalón,Dama,Entubado,Guess,1,400,150,1,400.0,0
+PAN-D-025,Pantalón Dama Acampanado Levi's T-5,Pantalón,Dama,Acampanado,Levi's,6,2400,960,4,400.0,0
+PAN-D-026,Pantalón Dama Acampanado Levi's T-7,Pantalón,Dama,Acampanado,Levi's,1,400,160,1,400.0,0
+PAN-D-027,Pantalón Dama Acampanado Levi's T-9,Pantalón,Dama,Acampanado,Levi's,6,2400,960,6,400.0,0
+PAN-D-028,Pantalón Dama Acampanado Levi's T-11,Pantalón,Dama,Acampanado,Levi's,4,1600,640,4,400.0,0
+PAN-D-029,Pantalón Dama Acampanado Levi's T-13,Pantalón,Dama,Acampanado,Levi's,3,1200,480,2,400.0,0
+PAN-D-030,Pantalón Dama Acampanado Levi's T-15,Pantalón,Dama,Acampanado,Levi's,5,2000,800,5,400.0,0
+PAN-D-031,Pantalón Dama Recto Oggi T-5,Pantalón,Dama,Recto,Oggi,3,1200,630,3,400.0,0
+PAN-D-032,Pantalón Dama Recto Oggi T-7,Pantalón,Dama,Recto,Oggi,12,4800,2520,11,400.0,1
+PAN-D-033,Pantalón Dama Recto Oggi T-9,Pantalón,Dama,Recto,Oggi,6,2400,1260,6,400.0,0
+PAN-D-034,Pantalón Dama Recto Oggi T-11,Pantalón,Dama,Recto,Oggi,4,1600,840,4,400.0,0
+PAN-D-035,Pantalón Dama Recto Oggi T-13,Pantalón,Dama,Recto,Oggi,9,3600,1890,8,400.0,1
+PAN-D-036,Pantalón Dama Recto Oggi T-15,Pantalón,Dama,Recto,Oggi,2,800,420,2,400.0,0
+PAN-D-038,Pantalón Dama Recto Levi's T-7,Pantalón,Dama,Recto,Levi's,1,400,160,1,400.0,0
+PAN-D-040,Pantalón Dama Recto Levi's T-11,Pantalón,Dama,Recto,Levi's,7,2800,1120,6,400.0,0
+PAN-D-042,Pantalón Dama Recto Levi's T-15,Pantalón,Dama,Recto,Levi's,2,800,320,2,400.0,0
+PAN-D-043,Pantalón Dama Mom jean Zara T-5,Pantalón,Dama,Mom jean,Zara,13,5200,2470,12,400.0,1
+PAN-D-044,Pantalón Dama Mom jean Zara T-7,Pantalón,Dama,Mom jean,Zara,15,6000,2850,14,400.0,1
+PAN-D-045,Pantalón Dama Mom jean Zara T-9,Pantalón,Dama,Mom jean,Zara,10,4000,1900,9,400.0,1
+PAN-D-046,Pantalón Dama Mom jean Zara T-11,Pantalón,Dama,Mom jean,Zara,6,2400,1140,5,400.0,0
+PAN-D-047,Pantalón Dama Mom jean Zara T-13,Pantalón,Dama,Mom jean,Zara,9,3600,1710,7,400.0,1
+PAN-D-048,Pantalón Dama Mom jean Zara T-15,Pantalón,Dama,Mom jean,Zara,6,2400,1140,4,400.0,0
+PAN-D-049,Pantalón Dama Baggy Zara T-5,Pantalón,Dama,Baggy,Zara,5,2000,950,5,400.0,0
+PAN-D-050,Pantalón Dama Baggy Zara T-7,Pantalón,Dama,Baggy,Zara,5,2000,950,5,400.0,0
+PAN-D-051,Pantalón Dama Baggy Zara T-9,Pantalón,Dama,Baggy,Zara,5,2000,950,4,400.0,0
+PAN-D-052,Pantalón Dama Baggy Zara T-11,Pantalón,Dama,Baggy,Zara,7,2800,1330,7,400.0,0
+PAN-D-053,Pantalón Dama Baggy Zara T-13,Pantalón,Dama,Baggy,Zara,6,2400,1140,5,400.0,0
+PAN-D-054,Pantalón Dama Baggy Zara T-15,Pantalón,Dama,Baggy,Zara,3,1200,570,3,400.0,0
